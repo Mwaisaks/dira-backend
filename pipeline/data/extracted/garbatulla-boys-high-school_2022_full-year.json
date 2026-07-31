@@ -1,0 +1,103 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of receipts and payments reflects school fund income -parent contributions of Kshs.4,608,178 as disclosed in Note 4 to the financial statements. However, the amount was not supported with schedule of each class of incomes generated during the year.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.4,485,897 as disclosed in Note 14 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payable balance were not provided for audit.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of financial assets and financial liabilities reflects bank and cash balances of Kshs.3,258,737 and Kshs.1,360 both totalling Kshs.3,260,097 as disclosed in Notes 10 and 11 to the financial statements. However, the balances were not supported with certificate of bank balance, bank reconciliation statement and board of survey report.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.22,366,466. The balance includes arrears totalling to Kshs.21,922,176 that had been outstanding for more than one year. However, there was no policy on the impairment of long outstanding fees arrears casting doubt on the fair statement of the accounts receivables balance.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 1 December, 2023 instead of the statutory deadline of 30 September, 2022.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Included in the amount is Kshs.145,000 transferred to Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the school procurement records revealed that during the year under review, the school did not have a procurement plan.",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the school did not have a school development plan as required by Section 2.2. of the Operation Manual for utilization of Learner Capitation Grant and Other Schools Funds.",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Physical inspection of the school library, revealed that various text books of undisclosed value delivered to the school from year 2018/2019 had not been issued to student as at 30 June, 2024. Further the storage space was poorly maintained exposing the books to damage from leaking roof. In addition, the list of undistributed books and the stock taking report (text books) as at 30 June,2022 was not provided for audit.",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the Board of Management held only one (1) meeting contrary to Section 6 (1) of the Basic Education Act ,2013 which states that a Board of Management shall meet at least once every four months. Further, examination of individual personal files of the members of the Board of Management revealed that details such as academic qualifications, appointment letters and curriculum vitae (CVs) were missing in their files.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.119,800,000 in respect of fixed assets which includes land with a balance of Kshs.20,000,000 and motor vehicles with a balance of Kshs.16,500,000. However, land ownership documents and motor vehicle log books were not provided for audit.",
+      "page": 21,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103254715",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1103253522",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1212796225",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10101203000006",
+      "page": 8
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1013866",
+        "1223370",
+        "209504"
+      ],
+      "quote": "Statement of cashflow reflects a cash and cash equivalent at the end of the year of Kshs.1,013,866. However, the statement of assets and liabilities reflects a cash and cash equivalent of Kshs.1,223,370leading to unexplained variance of Kshs.209,504.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3121950",
+        "1751650",
+        "1370300"
+      ],
+      "quote": "The statement of financial performance reports an opening balance for school fund income-parents' contribution of Kshs.3,121,950, whereas Note 4 to the financial statements reflects an opening balance of Kshs.1,751,650, resulting in an unexplained variance of Kshs.1,370,300.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3390320",
+        "3391424",
+        "1104"
+      ],
+      "quote": "School fund income-parents contribution - Note 4 3,390,320 3,391,424 1,104",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1104",
+        "3391424",
+        "3390319"
+      ],
+      "quote": "Miscellaneous Income- Note 5 1,104 3,391,424 3,390,319",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1455380",
+        "1355380",
+        "100000"
+      ],
+      "quote": "Operation - Note 7 1,455,380 1,355,380 100,000",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "14840431",
+        "1354530",
+        "13485901"
+      ],
+      "quote": "Accounts Receivable -Note 13 14,840,431 1,354,530 13,485,901",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3390320",
+        "1639720",
+        "1750600"
+      ],
+      "quote": "School Fund Income - Parents' Contribution 3,390,320 1,639,720 1,750,600",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1104",
+        "0",
+        "1104"
+      ],
+      "quote": "Miscellaneous income 1,104 0 1,104",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "397535",
+        "325875",
+        "71660"
+      ],
+      "quote": "Payments for Tuition 397,535 325,875 71,660",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1455380",
+        "990275",
+        "465105"
+      ],
+      "quote": "Payments for Operations 1,455,380 990,275 465,105",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3252135",
+        "1893645",
+        "1358490"
+      ],
+      "quote": "Boarding and School Fund 3,252,135 1,893,645 1,358,490",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3390320",
+        "1639720",
+        "1750600"
+      ],
+      "quote": "School Fund Income - Parents' Contribution 3,390,320 1,639,720 1,750,600",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1104",
+        "0",
+        "1104"
+      ],
+      "quote": "Miscellaneous income 1,104 0 1,104",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "397535",
+        "325875",
+        "71660"
+      ],
+      "quote": "Payments for Tuition 397,535 325,875 71,660",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1455380",
+        "990275",
+        "465105"
+      ],
+      "quote": "Payments for Operations 1,455,380 990,275 465,105",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3252135",
+        "1893645",
+        "1358490"
+      ],
+      "quote": "Boarding and School Fund 3,252,135 1,893,645 1,358,490",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "14840431"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 13 to the financial statements reflects accounts receivable balance of Kshs.14,840,431. However, the supporting schedules, detailed aging analysis, issued invoices and listing of the students with outstanding fees indicating how much each owes were not provided for audit review.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1198310"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 10 to the financial statements reflect an amount of Kshs.1,198,310 with respect to bank balances. However, the school did not maintain a cashbook for the infrastructure account and no cash survey was performed.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1198310"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed under Note 10 to the financial statements, reflects a balance of Kshs.1,198,310 in respect of bank accounts as at 30 June, 2025. However, a review of the school bankers as presented in the financial statements revealed that the school maintained an NG-CDF account at Equity Bank and whose balance was not disclosed.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "42383"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with the school records revealed that during the period of 22 August, 2024 and 28 May,2025, NEMIS reflected 122 and 94 students respectively while records from the school had 113 and 90 students respectively, resulting to an overfunding of the school by an amount of Kshs.42,383.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "344000",
+        "91500",
+        "252500"
+      ],
+      "quote": "Included in the amount is Kshs.344,000 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the school's facilities. However, only Kshs.91,500 was transferred to infrastructure account, leaving a balance of Kshs.252,500 as at 30 June, 2025.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "31300"
+      ],
+      "quote": "Included in this expenditure is an amount of Kshs.31,300 transferred to Kenya Secondary School Heads Association (KESSHA).",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The School did not have an established procurement function managed by qualified procurement professional as required under Section 47(2) of the Public Procurement and Asset Disposal Act, 2015",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School did not have an approved School Improvement Plan",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the school did not have an approved salary structure for supporting staff, an approved staff establishment, or a formal scheme of service for Board of Management teachers",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "60098045"
+      ],
+      "quote": "Annex 2 to the financial statements on summary of the fixed assets register reflected an amount of Kshs.60,098,045. However, the detailed fixed assets register indicated unvalued school land whose ownership documents was not provided for audit.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "no evidence was provided to confirm that any of these Committees held meetings during the year under review.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the Board of Management convened only one meeting, held on 11 October, 2024",
+      "page": 25,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103343009",
+      "page": 9
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10111203000011",
+      "page": 9
+    },
+    {
+      "bank": "ABSA",
+      "account_raw": "0132009708",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1266987185",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "0410279919080",
+      "page": 9
+    }
+  ]
+}

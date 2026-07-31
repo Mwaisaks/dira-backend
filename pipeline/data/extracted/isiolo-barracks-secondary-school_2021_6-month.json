@@ -1,0 +1,179 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "615002",
+        "1133502",
+        "518500"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... Capitation Grants for Tuition 615,002 1,133,502 518,500",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "5714931",
+        "3828245",
+        "1886686"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... School Fund Income- Parents Contributions/Fees 5,714,931 3,828,245 1,886,686",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "792650",
+        "816650",
+        "24000"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... School Fund Income - Other Receipts 792,650 816,650 24,000",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "786729",
+        "973306",
+        "186577"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... Payments for Tuition 786,729 973,306 186,577",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1295595",
+        "1945180",
+        "649585"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... Payments for Operations 1,295,595 1,945,180 649,585",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3458489",
+        "4173599",
+        "715110"
+      ],
+      "quote": "Comparison of the statement of receipts and payments and statement of cash flows revealed the following variances; ... Boarding and School Fund Payments 3,458,489 4,173,599 715,110",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "3952765",
+        "3829840",
+        "122925"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations amount of Kshs.3,952,765 as disclosed in Note 2 to the financial statements. Review of the NEMIs capitation disbursements made to the School revealed an amount of Kshs.3,829,840 resulting to an unexplained variance of Kshs.122,925.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2697666"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects total cash and cash equivalents balance of Kshs.2,697,666 as disclosed in Notes 8 and 9 to the financial statements. However, the balances were not supported with bank reconciliation statements and board of survey report.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "7828044"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.7,828,044 as disclosed in Note 11 to the financial statements. The balance relates to arrears of school fees for earlier years but was not supported with detailed analysis of students in arrears.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "98000"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.98,000 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1869500"
+      ],
+      "quote": "Included in the amount is Kshs.1,869,500 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, no transfer had been made to the infrastructure account as at 30 June,2021.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 27 November,2023 instead of the statutory deadline of 30 September, 2021.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "622272"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with records from the County Director of Education revealed that during the period, NEMIS reflected four hundred and seventy-nine (479) students while records from the school management had five hundred and seven (507) students, resulting to unregistered twenty-eight (28) students. ... The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.622,272.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the audit, it was noted that the school maintained a fixed asset register. However, the register was incomplete as it did not provide details such as date of asset acquisition, location and unique identification as required making it difficult to keep track of the assets acquired, location of the asset and disposal.",
+      "page": 22,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB BANK",
+      "account_raw": "1127189522",
+      "page": 7
+    },
+    {
+      "bank": "KCB BANK",
+      "account_raw": "1226100678",
+      "page": 7
+    },
+    {
+      "bank": "ABSA BANK",
+      "account_raw": "0421031126",
+      "page": 7
+    },
+    {
+      "bank": "ABSA BANK",
+      "account_raw": "2022258764",
+      "page": 7
+    },
+    {
+      "bank": "CO-OPERATIVE BANK",
+      "account_raw": "011394382299500",
+      "page": 7
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410266652355",
+      "page": 7
+    }
+  ]
+}

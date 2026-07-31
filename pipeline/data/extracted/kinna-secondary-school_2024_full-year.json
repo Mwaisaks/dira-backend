@@ -1,0 +1,198 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "37255530",
+        "38103893",
+        "848363"
+      ],
+      "quote": "Note13 to the financial statements reflects fees arrears opening balance of Ksh.37,255,530 which differs with the prior year financial statements that has fee arrears of Ksh.38,103,893 leading to unreconciled variance of Kshs.848,363.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "24462259",
+        "24613264",
+        "151005"
+      ],
+      "quote": "Note 15 to the financial statements indicates fund balances brought forward of Ksh.24,462,259 which differs with the prior year financial statements fund balance carried forward of Ksh.24,613,264 leading to unreconciled variance of Kshs.151,005.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "30963774",
+        "30797692",
+        "166082"
+      ],
+      "quote": "The statement of assets and liabilities is not balancing by Ksh.166,082 as it reflects net financial assets of Ksh.30,963,774 against net assets of Ksh.30,797,692.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11203794",
+        "13395060",
+        "2191266"
+      ],
+      "quote": "School fund income- parents contributions/ fees 11,203,794 13,395,060 2,191,266",
+      "page": 18,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3937202",
+        "3508714",
+        "428488"
+      ],
+      "quote": "Operations payments 3,937,202 3,508,714 428,488",
+      "page": 18,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "9965422",
+        "8460939",
+        "1504483"
+      ],
+      "quote": "Boarding and school fund payments 9,965,422 8,460,939 1,504,483",
+      "page": 18,
+      "confidence": 0.8
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "30707434"
+      ],
+      "quote": "Receivables\nThe statement of assets and liabilities reflects an amount of Kshs.30,707,434 as\ndisclosed in Note 13 in respect of accounts receivable. The accounts receivable balance\nrelating to fees arrears, was not supported by the debtors' schedule showing the opening\nbalances, receivables for the year and outstanding balances.\nFurther, fees arrears totaling Kshs.28,516,168 or 93% of the accounts receivable were\none (1) year and above old. The school has not developed a mechanism to ensure",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2120938"
+      ],
+      "quote": "Unsupported Payables The statement of Assets and Liabilities and Note 14 to the financial statements reflects total payables amounting to Kshs.2,120,938 as at 30 June, 2024. However, the payables schedule provided for audit review did not indicate the ageing analysis of prepaid fees and therefore it was not possible to ascertain how long the payables had been outstanding. ln addition, the School did not maintain a ledger for the payables and there was no movement schedule to show the opening balance, additions, amounts settled during the year and the closing balance. ln the circumstances, the accuracy and completeness of trade payables balance of Kshs.2,120,398 could not be confirmed. The audit was conducted in ac",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Kinna Secondary School did not prepare and submit an annual report on governance to the Director of Basic Education, contrary to Section 60 of the Basic Education Act, 2013",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School did not have an approved School Improvement Plan.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the school's dormitories and classrooms windows have grills contrary to Regulation 83(g) of the Basic Education Regulations. It was also noted that the school did not have a functional alarm contrary to Regulation 83(i) of the Basic Regulations.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1441900"
+      ],
+      "quote": "the school was funded by the Ministry of Health Infrastructure Grants amounting Ksh.1,441,900. It was however noted and reported in the summary report of performance that no development project was carried in the school in the financial year ended 30 June, 2024.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1441900"
+      ],
+      "quote": "The statement of receipts and payments as at 30 June, 2024 reflects infrastructure grants amounting to Kshs.1,441,900 as disclosed in Note 3 to the financial statements. These are funds from the Ministry of Education which were credited in the operations bank account because the school management at that time had not opened an infrastructure account thus the grants were not transferred upon receipt to the school infrastructure account.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "100000"
+      ],
+      "quote": "Management used imprest totaling to Kshs.100,000 to procure exercise books and other stationeries contrary to Regulation 91(1) of the Public Finance Management (National Governments) Regulations, 2015",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "155000"
+      ],
+      "quote": "Included in the balance are co-curricular funds totaling Kshs.155,000 transferred to Kenya Secondary School Heads Association, a private entity that is not subject to Public Finance Regulations.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "301080"
+      ],
+      "quote": "statutory deductions amounting to Kshs.301,080 in respect to NSSF were not remitted to the Fund during the year under review",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1172",
+        "625",
+        "547"
+      ],
+      "quote": "the Institute distributed 1,172 books to the school while only 625 books were issued to the students, resulting in an unexplained excess of textbooks of 547 in the school store.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the school has not developed a formal documented and tested emergency procedures.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "21300000"
+      ],
+      "quote": "er balance of\nKshs.26,226,540 in respect of fixed assets which includes the school land (30 acres)\nvalued at Ksh.21,300,000. ltwas however noted that management has not obtained a\ntitle deed for the land.\nln the circumstances, ownership of the land could not be confirmed.\nThe audit was conducted in accordance with ISSAI 2315 and ISSAI 2330. The standards",
+      "page": 24,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "",
+      "account_raw": "10111203000089",
+      "page": 43
+    },
+    {
+      "bank": "",
+      "account_raw": "10111203000013",
+      "page": 43
+    },
+    {
+      "bank": "",
+      "account_raw": "103263366",
+      "page": 43
+    }
+  ]
+}

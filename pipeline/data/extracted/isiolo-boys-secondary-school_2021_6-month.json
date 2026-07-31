@@ -1,0 +1,136 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "5144724",
+        "5665459",
+        "520735"
+      ],
+      "quote": "The statement of receipts and payments reflects school fund Income-other receipts of Kshs.S,144,724 as disclosed in Note 4 to the financial statements. However, review of the bank statements and cash books revealed total of in collection Kshs.5,665,459 resulting unreconciled variance of Kshs.520,735.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "6825048",
+        "6654018",
+        "171030"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.6,825,048 as disclosed in Note 12 to the financial statements. However, supporting documents reflect balance of Kshs.6,654,018 resulting in unreconciled variance of Kshs.171,030.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "226148",
+        "133828",
+        "80464",
+        "53364"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects cash and cash equivalent balance of Kshs.226,148 as disclosed in Note 8 to the financial statements. The balance includes school fund account-boarding balance of Kshs.133,828 while the respective cashbook reflect a balance of Kshs.80,464 resulting in unreconciled variance of Kshs.53,364.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "138523",
+        "247800",
+        "109277"
+      ],
+      "quote": "Payment for tuition 138,523 247,800 109,277",
+      "page": 21,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4606741",
+        "4386202",
+        "220539"
+      ],
+      "quote": "Boarding and school fund payments 4,606,741 4,386,202 220,539",
+      "page": 22,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3815679",
+        "2765382",
+        "6943701",
+        "4931064",
+        "328022",
+        "265682"
+      ],
+      "quote": "The statement of budgeted versus actual amounts reflects actual receipts of Kshs.3,815,679 and actual expenditure of Kshs.2,765,382. However, the statement of receipts and payments reflects total receipts of Kshs.6,943,701 and total expenditure of Kshs.4,931,064 resulting in unexplained variance of Kshs.3,28,022 and Kshs.2,65,682 respectively.",
+      "page": 22,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "17772302",
+        "19784939",
+        "2012637"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accumulated fund brought forward of Kshs.17,772,302 while Note 13 reflects Kshs.19,784,939 resulting to unreconciled variance of Kshs.2,012,637.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "26383840",
+        "23871303"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts receivable balance of Kshs.26,383,840 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are receivables amounting to Kshs.23,871,303 which had been outstanding for more than one year.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "100000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed asset register balance of Kshs.192,980,000 in respect of fixed assets which includes land with a balance of Kshs.100,000,000. However, land ownership documents were not provided for audit.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "6825048",
+        "4900825"
+      ],
+      "quote": "The statement of financial assets and financial liabilities and as disclosed in Note 12 to the financial statements reflects payables balance of Kshs.6,825,048. However, included in the balance are trade payables balance of Kshs.4,900,825 which had been outstanding for more than two (2) years.",
+      "page": 25,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "EQUITY BANK LIMITED",
+      "account_raw": "041029148596",
+      "page": 7
+    },
+    {
+      "bank": "EQUITY BANK LIMITED",
+      "account_raw": "0410291811087",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLITATED BANK LIMITED",
+      "account_raw": "r0r u 200000276",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLITATED BANK LIMITED",
+      "account_raw": "r0l r203000t 94",
+      "page": 7
+    }
+  ]
+}

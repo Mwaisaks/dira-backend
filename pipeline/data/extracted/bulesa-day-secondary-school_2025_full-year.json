@@ -1,0 +1,126 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4311279"
+      ],
+      "quote": "The statement of assets and liabilities and Note 13 to the financial statements reflect accounts receivables balance of Kshs.4,311,279, in respect of fees arrears. However, supporting schedules, issued invoices and a detailed listing of students with outstanding balances indicating amounts owed were not provided for audit review.",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3194454"
+      ],
+      "quote": "Further review revealed that a balance of Kshs.3,194,454 representing 74% of the receivables, had been outstanding for more than one (1) year. However, there was no detailed ageing analysis and policy on the impairment of long outstanding fees arrears casting doubt on full recoverability of the accounts receivables balance.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "983565",
+        "2942726",
+        "1205000",
+        "5131289",
+        "7385340",
+        "2254051"
+      ],
+      "quote": "The statement of financial performance reflects capitation grants for tuition, capitation grants for operations and capitation grants for infrastructure amount of Kshs.983,565, Kshs.2,942,726 and Kshs.1,205,000 respectively as disclosed in Notes 1 and Note 2 and Note 3 to the financial statements totaling Kshs.5,131,289 received for three hundred and thirty one (331) students as per National Education Management Information System (NEMIS) records. However, enrolment records maintained by the School indicated a total of 332 students during the period under review. Based on the approved capitation rate of Kshs.22,245 per learner, the expected capitation funding for three hundred and thirty two (332) learners should have amounted to Kshs.7,385,340. This resulted in underfunding of Kshs.2,254,051.",
+      "page": 25,
+      "confidence": 0.85
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "874000"
+      ],
+      "quote": "Included in this amount was Kshs.874,000 relating to infrastructure grants intended for maintenance and improvement of the School's facilities. However, the amount was not transferred to the infrastructure bank account as required.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "28300"
+      ],
+      "quote": "Included in this expenditure is an amount of Kshs.28,300 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3105810",
+        "4277221"
+      ],
+      "quote": "Further, the statement of financial performance and as disclosed in Note 8 to the financial statements reflect an amount of Kshs.3,105,810 in payments for infrastructure and Kshs.4,277,221 on payments for NGCDF projects which were for the construction of departmental offices and construction of a School laboratory respectively. However, the Management did not provide a report of all signed contracts...",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3105810"
+      ],
+      "quote": "The statement of financial performance and as disclosed in Note 8 to the financial statements reflect infrastructure payments amounting to Kshs.3,105,810 in respect of construction of departmental offices. However, review of payment records revealed that the Public Procurement Capacity Building Levy was not deducted at the time of making payments to the contractor.",
+      "page": 27,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The audit revealed that the School had not registered with the Office of the Data Protection Commissioner (ODPC) as a data controller and data processor, despite actively collecting, processing, and storing personal data of staff, service providers and students during the year under review.",
+      "page": 27,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "audit verification established that the School occupies a parcel of land for which no title deed or ownership documentation was provided for audit review.",
+      "page": 28,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Inspection of the School library revealed that the School did not receive set books during the year under review, resulting in a deficit of ninety-three (93) set books expected from the Ministry of Education through the Kenya Institute of Curriculum Development.",
+      "page": 28,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity Bank",
+      "account_raw": "0410260442283",
+      "page": 9
+    },
+    {
+      "bank": "Equity Bank",
+      "account_raw": "0410260442268",
+      "page": 9
+    },
+    {
+      "bank": "Equity Bank",
+      "account_raw": "0410263431651",
+      "page": 9
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111203000063",
+      "page": 9
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111301000438",
+      "page": 9
+    },
+    {
+      "bank": "Equity Bank",
+      "account_raw": "0410285967428",
+      "page": 9
+    }
+  ]
+}

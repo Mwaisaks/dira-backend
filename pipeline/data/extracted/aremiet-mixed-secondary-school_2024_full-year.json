@@ -1,0 +1,152 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the bank reconciliation statements for the four bank accounts held by the School were not provided for audit review and the School did not prepare the board of cash survey report to confirm the reported balances. Further, the overdrawn cash balance of Kshs.3,603, which has been offset against the bank balances was neither explained nor supported.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1446950"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 13 to the financial statements reflects accounts receivable balance of Kshs.1,446,950, in respect of fees arrears. However, the supporting schedules, issued invoices and listing of the students with outstanding fees indicating how much each owes were not provided for audit review. Further, included in the balance are fees arrears amounting to Kshs.1,213,950 which had been outstanding for more than one (1) year.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1294000"
+      ],
+      "quote": "sh equivalents\nbalance of Kshs.616,014 could not be confirmed.\n2. Unsupported and Long Outstanding Accounts Receivables\nThe statement of assets and liabilities and as disclosed in Note 13 to the financial\nstatements reflects accounts receivable balance of Kshs.1,446,950, in respect of fees\narrears. However, the supporting schedules, issued invoices and listing of the students\nwith outstanding fees indicating how much each owes were not provided for audit review.\nFurther, included in the balance are fees arrears amounting to Kshs.1,213,950 which had\nbeen outstanding for more than one (1) year. Management did not provide the detailed\nageing analysis of the receivables, a policy on impairment of long outstanding receivables\nto support assessment of recoverability and explanation on how it intends to recover the\namount.\nln the circumstances, the accuracy, completeness and recoverability of accounts\nreceivable balance of Kshs.1,446,950 could not be confirmed.\n3. Unsupported School Fund Income - Parents'Contribution\nThe statement of receipts and payments and as disclosed in Note 4 to the financial\nstatements reflects schoolfund income - parents'contribution receipts of Kshs.1,294,000.\nReport of the Auditor-General on Aremiet Mixed Secondary Schoolfor the year ended 30 June, 2024 - lsiolo County",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1232746",
+        "1228573"
+      ],
+      "quote": "The statement of receipts and payments and as disclosed in Note 9 to the financial statements reflects boarding and school fund payments balance of Kshs.1 ,232,746. However, examination of payment records revealed that Management made payments totalling Kshs.1 ,228,573 for lunch program without proper support documents such as purchase requisitions, local purchase orders, supplier invoices and delivery notes. ln the circumstances, the accuracy, completeness and regularity of the boarding and schoolfund payments of Kshs.1 ,232,746 could not be confirmed. T",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "780863",
+        "211315"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 14 to the financial statements reflects Kshs.780,863 in relation to accounts payables which relates to trade creditors, prepaid school fees and retention monies. Included in the accounts payables is an amount of Kshs.211,315, which had been outstanding for more than one (1) year and risk of loss of public funds through litigations, interests and penalties.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "572210",
+        "337697"
+      ],
+      "quote": "Unreconciled Students Enrolment Data\nThe statement of receipts and payments reflects capitation grants for tuition and\ncapitation grants for operations totalling Kshs.572,210. Comparison of data from National\nEducation Management and lnformation System (NEMIS) with the School records\nrevealed NEMIS reflected enrolment of sixty-one (61) students while records from the\nSchool had ninety-seven (97) students, resulting in an underfunding of the School by an\namount of Kshs.337,697. This was contrary to Ministry of Education vide Circular\nMOE.HQs/31101181 (46) dated 7 February, 2022 and Circular MOE.HQS/3/13/3 dated\n16 June, 2021",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the Schooldid not have an approved School lmprovement Plan, contrary to Section 2.2 of the Ministry of Education Operation Manual, 2019",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School had not registered with the Office of the Data Protection Commissioner (ODPC) as a data controller and data processor",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements presented for audit did not include all information provided in the format prescribed and published by the Public Sector Accounting Standards Board (PSASB) as the statement of school management responsibility, the statement of receipts and payments, the statement assets and liabilities and the statement cash flows were not signed by the Chairman of the Board, the principaland bursar/finance officer and the date of approval of the three financial statements was also not indrcated. Further, the statement of cash flows and the statement of budgeted versus actual amounts were erroneously indicated for the year ended 30 June, 2023 instead of 2024.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the Board did not convene meetings during the year under review. This was contrary to Section 6(1) of the Basic Education Act, 2013, which requires the Board to meet at least once every four months. Further, although the Board had established committees, namely the Academic Committee, Discipline and Welfare Committee, Audit Committee, and Finance, Procurement and General-Purpose Committee, no supporting documentation such as attendance registers or minutes was provided to confirm that these committees held meetings during the year under review",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8825000",
+        "1400000"
+      ],
+      "quote": "Annex 2 to the financial statements on summary of the fixed assets register reflect total assets amount of Kshs.8,825,000, which include School land with historical cost of Kshs.1,400,000. However, the ownership documents were not provided for audit and the register lacked information on the asset's purchase date, coding, serial numbers.",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School lacked an internal audit unit as required by Regulation 166(1) and (2) of the Public Finance Management (National Government) Regulation, 2015",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The school did not have a risk management policy, contrary to Regulation 165(1) of the Public Finance Management (National Government) Regulations, 2015",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School malorly relies on a manual system for processing and records keeping in recording of school income and payments and is thus exposed to risks associated with manual records keeping",
+      "page": 23,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "K.C.B",
+      "account_raw": "1234',735229",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "12261566t4",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "122289180",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1260150674",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "04 | 028 127 1 20 (CL,l' t ACCOI-INT",
+      "page": 9
+    }
+  ]
+}

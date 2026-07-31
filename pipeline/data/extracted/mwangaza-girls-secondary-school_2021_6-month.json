@@ -1,0 +1,148 @@
+{
+  "findings": [
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "2242016",
+        "3217102",
+        "975086"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations and infrastructure amounts of Kshs.2,242,016 and Kshs.596,000 as disclosed in Note 2 and Note 3 to the financial statements. Review of the National Education Management Information System (NEMIS) capitation disbursements made to the School reflects capitation grants for operations and infrastructure amounts of Kshs.3,217,102 and Kshs.1,311,500 respectively, resulting in an unexplained variances of Kshs.975,086 and Kshs.715,500.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "596000",
+        "1311500",
+        "715500"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations and infrastructure amounts of Kshs.2,242,016 and Kshs.596,000 as disclosed in Note 2 and Note 3 to the financial statements. Review of the National Education Management Information System (NEMIS) capitation disbursements made to the School reflects capitation grants for operations and infrastructure amounts of Kshs.3,217,102 and Kshs.1,311,500 respectively, resulting in an unexplained variances of Kshs.975,086 and Kshs.715,500.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "975086",
+        "499086",
+        "476000"
+      ],
+      "quote": "However, out of the operation variance of Kshs.975,086, an amount of Kshs.499,086 was received in July, 2021 resulting to an unexplained variance of Kshs.476,000.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4036751"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects cash and cash equivalents balance of Kshs.4,036,751 which, as disclosed in Note 8 and Note 9 to the financial statements, comprises of bank balances totalling Kshs.3,958,077 in the School's seven (7) bank accounts and a cash in hand balance of Kshs.78,674. However, the bank balances were not supported by bank reconciliation statements, while the cash in hand balance was not supported by a board of survey report.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "113500"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.113,500 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "153718"
+      ],
+      "quote": "Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the financial period 2020/2021, NEMIS reflected one thousand and thirteen (1,013) students while records from the School had one thousand and fifty-five (1,055) students, resulting in an underfunding of the School by an amount of Kshs.153,718.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "286825",
+        "215955"
+      ],
+      "quote": "The statement of financial assets and financial liabilities and as disclosed in Note 12 to the financial statements reflects payables balance of Kshs.286,825. However, included in the balance are trade payables balance of Kshs.215,955 which had been outstanding for more than two (2) years, and risk loss of public funds through litigations, interests and penalties.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2242016",
+        "2838016",
+        "596000"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operation of Kshs.2,242,016 but the respective Note 2 to the financial statements reflects Kshs.2,838,016 resulting in a variance of Kshs.596,000.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "596000"
+      ],
+      "quote": "Further, the statement reflects capitation grant for infrastructure of Kshs.596,000 which has been referenced to Note 3 to the financial statements. However, Note 3 refers to parent contribution and has nil amount.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2374421",
+        "961661"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivables balance of Kshs.2,374,421 in respect of fees arrears as disclosed in Note 11 to the financial statements. Included in the balance is accounts receivable balance of Kshs.961,661 which had been outstanding for more than (two) 2 years.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets with no entries and balances reflected. Further, no updated fixed asset register was provided for audit review.",
+      "page": 18,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "179841433",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841360",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "171376383",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1260832260",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "179841557",
+      "page": 7
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279866443",
+      "page": 7
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279604294",
+      "page": 7
+    }
+  ]
+}

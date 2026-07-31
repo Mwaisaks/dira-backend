@@ -1,0 +1,89 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "252480",
+        "180158",
+        "72322"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding and school fund payments amounting to Kshs.252,480 as disclosed in Note 7 to the financial statements. However, Management provided supporting schedules and payment vouchers totalling Kshs.180,158, resulting in an unsupported amount of Kshs.72,322.",
+      "page": 13,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "210357",
+        "190357",
+        "20000"
+      ],
+      "quote": "The statement of cash flows reflects cash and cash equivalents balance at the beginning of the year of Kshs.210,357. However, the cash and cash equivalents at the end of the previous year (2020/2021) was Kshs.190,357 resulting in an unexplained variance of Kshs.20,000.",
+      "page": 13,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "120450",
+        "140450"
+      ],
+      "quote": "Further the closing balance in the statement of cash flows of Kshs.120,450 differs with the balance of Kshs.140,450 in the statement of assets and liabilities.",
+      "page": 13,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, land ownership documents were not provided for audit.",
+      "page": 16,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "As previously reported, review of correspondences revealed that the School had not received textbooks from the Ministry of Education since 2020.",
+      "page": 16,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "529206",
+        "184000"
+      ],
+      "quote": "The statement of receipts and payments reflects operations grants amount of Kshs.529,206 as disclosed in Note 2 to the financial statements from the Ministry of Education credited in the operations bank account. Included in the amount is Kshs.184,000 in respect of infrastructure grants which were not transferred to the infrastructure bank account for maintenance and improvement of the school's facilities as at 30 June, 2022.",
+      "page": 15,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "124246",
+        "529206",
+        "653452",
+        "903698"
+      ],
+      "quote": "capitation grants for operations amount of Kshs.124,246 and Kshs.529,206, respectively\nas disclosed in Note 1 and Note 2 to the financial statements totaling Kshs.653,452.\nHowever, comparison of data from National Education Management and information\nSystem (NEMIS) with School records revealed that during the financial year 202112022,\nNEMIS reflected forty four (44) students while School records had a total of seventy (70)\nstudents, resulting in an underfunding of the School by an amount of Kshs.903,698 This\nwas contrary to the Ministry of Education Circular MOE.HQS/3/13/3 dated 16 June,\n2021 on rmplementation of Free Day Secondary Education (FDSE) which requires all",
+      "page": 15,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000205",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000206",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000203",
+      "page": 7
+    }
+  ]
+}

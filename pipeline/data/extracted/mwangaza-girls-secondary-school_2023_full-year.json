@@ -1,0 +1,120 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4197646",
+        "5028446",
+        "830800"
+      ],
+      "quote": "on grants for operations and\ninfrastructure amounts of Kshs.4,197,646 and Kshs.787,000 as disclosed in Note 2\nand Note 3 to the financial statements. Review of the National Education Management\nlnformation System (NEMIS) capitation disbursements made to the School reflects\ncapitation grants for operations and infrastructure amounts of Kshs.5,028,446 and\nKshs.1,666,000 respectively, resulting in unexplained variances of Kshs.830,800 and\nKshs.879,000 respectively.\nln the circumstances, the accuracy of capitation grants for operations and\ninfrastructure totalling Kshs.4,984,646 could not be confirmed.\n2. Unsupported Cash and Cash Equivalents",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "787000",
+        "1666000",
+        "879000"
+      ],
+      "quote": "on grants for operations and\ninfrastructure amounts of Kshs.4,197,646 and Kshs.787,000 as disclosed in Note 2\nand Note 3 to the financial statements. Review of the National Education Management\nlnformation System (NEMIS) capitation disbursements made to the School reflects\ncapitation grants for operations and infrastructure amounts of Kshs.5,028,446 and\nKshs.1,666,000 respectively, resulting in unexplained variances of Kshs.830,800 and\nKshs.879,000 respectively.\nln the circumstances, the accuracy of capitation grants for operations and\ninfrastructure totalling Kshs.4,984,646 could not be confirmed.\n2. Unsupported Cash and Cash Equivalents",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2031160"
+      ],
+      "quote": "The statement of assets and liabilities reflects cash and cash equivalents balance of Kshs.2,031,160 which, as disclosed in Note 10 and Note 11 to the financial statements, comprise of bank balances totalling Kshs.2,028,634 held in seven (7) bank accounts and cash on hand of Kshs.2,526. However, the bank balances were not supported by bank reconciliation statements while the cash on hand was not supported by a board of survey report.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "208450"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.208,450 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "405390"
+      ],
+      "quote": "Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the financial year, NEMIS reflected one thousand six hundred and sixty-six (1,666) students while records from the School had one thousand five hundred and twenty-seven (1,527) students, resulting in an overfunding of the School by an amount of Kshs.405,390.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements presented for audit did not include all information provided in the format prescribed and published by the Public Sector Accounting Standards Board (PSASB) as follows; The statement of cash flows was not referenced to explanatory notes for some items. ii. Commentary on significant over/under budget utilization was not included on the statement of budgeted vs actual amounts.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements for the year ended 30 June, 2023 were submitted to the Auditor-General for audit on 18 October, 2025. This was contrary to Section 81(1)(4) of the Public Finance Management Act, 2012 which provides that financial statements should be submitted for audit not later than three (3) months after the end of each financial year, in this case 30 September, 2023.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2147826"
+      ],
+      "quote": "Included in the balance is accounts receivable balance of Kshs.2,147,826 which had been outstanding for more than two (2) years. However, there was no policy on impairment of long outstanding fees arrears casting doubt on full recoverability of the accounts receivables balance.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets balance of Kshs.17,507,565 which includes land with a nil balance. However, land ownership documents were not provided for audit. Further, Management did not prepare an updated fixed asset register and the assets were not tagged.",
+      "page": 22,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1179841433",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841360",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1171376383",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1260832260",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841557",
+      "page": 10
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279866443",
+      "page": 10
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279604294",
+      "page": 10
+    }
+  ]
+}

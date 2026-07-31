@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+pipeline/data/raw_pdfs/
+pipeline/data/ocr_text/

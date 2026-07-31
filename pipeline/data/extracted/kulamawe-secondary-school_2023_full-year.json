@@ -1,0 +1,77 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "9079444",
+        "4760815",
+        "4318629"
+      ],
+      "quote": "The statement of receipts and payments reflects school fund income- parents contribution of Kshs.9,079,444 while the statement of cashflows reflects an amount of Kshs.4,760,815 resulting in unreconciled variance of Kshs.4,318,629.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "9430715",
+        "2764304"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.9,430,715 in respect of fees arrears as disclosed in Note 13 to the financial statements. However, included in the balance are receivables amounting to Kshs.2,764,304 which had been outstanding for more than three years.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "147250"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.147,250 transferred to Kenya Secondary School Heads Association (KESSHA).",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "211",
+        "240",
+        "29",
+        "645076"
+      ],
+      "quote": "Comparison of data from National Education Management and Information System (NEMIS) with records from the County Director of Education revealed that during the financial year 2022/2023, NEMIS reflected of two hundred and eleven (211) students while records from the County Director of Education had two hundred and forty (240) students, resulting to unregistered twenty-nine (29) students. ... The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.645,076.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.39,442,280 in respect of fixed assets which includes land with a balance of Kshs.8,000,000. However, land ownership documents were not provided for audit.",
+      "page": 22,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410261545569",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886476",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886516",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410266863845",
+      "page": 8
+    }
+  ]
+}

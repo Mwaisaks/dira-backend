@@ -1,0 +1,150 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3226508",
+        "2856062",
+        "370446"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and statement of cashflows revealed variances as detailed below; Boarding and school fund payment: Statement of Receipts and Payments (Kshs) 3,226,508, Statement of Cash flows (Kshs) 2,856,062, Variance (Kshs) 370,446",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "467106",
+        "382916",
+        "84190"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and statement of cashflows revealed variances as detailed below; Tuition: Statement of Receipts and Payments (Kshs) 467,106, Statement of Cash flows (Kshs) 382,916, Variance (Kshs) 84,190",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3418000",
+        "2504986",
+        "913014"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and statement of cashflows revealed variances as detailed below; School fund Income- parents contribution: Statement of Receipts and Payments (Kshs) 3,418,000, Statement of Cash flows (Kshs) 2,504,986, Variance (Kshs) 913,014",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3418000",
+        "2504986",
+        "913014"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and corresponding Notes to the financial statements revealed the following variances; School Fund Income- Parents Contribution: Statement of Receipts & Payments (Kshs) 3,418,000, Notes to the Financial Statements (Kshs) 2,504,986, Variance (Kshs) 913,014",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "126",
+        "2505112",
+        "2504986"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and corresponding Notes to the financial statements revealed the following variances; Other Receipts: Statement of Receipts & Payments (Kshs) 126, Notes to the Financial Statements (Kshs) 2,505,112, Variance (Kshs) 2,504,986",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "467106",
+        "382916",
+        "84190"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and corresponding Notes to the financial statements revealed the following variances; Payments for Tuition: Statement of Receipts & Payments (Kshs) 467,106, Notes to the Financial Statements (Kshs) 382,916, Variance (Kshs) 84,190",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "1528832",
+        "1376450",
+        "152382"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations of Kshs.1,528,832 as disclosed in Note 2 to the financial statements. However, confirmation from the Ministry of Education reflected an amount of Kshs.1,376,450 resulting in unreconciled variance of Kshs.152,382.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1280719",
+        "947150",
+        "8100",
+        "1272619",
+        "333569"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.1,280,719. The balance includes an amount of Kshs.947,150 relating to the period under review. However, analysis of accounts payable at Annex 1 reflects a balance of Kshs.8,100 resulting in unreconciled variance of Kshs.1,272,619. Further, the balance includes an amount of Kshs.333,569 relating prior years whose detailed analysis was not provided for audit.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "14686251"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.14,686,251. However, detailed analysis of students with arrears of school fees was not provided for audit.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1956393",
+        "71530",
+        "1235290"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects bank and cash balances of Kshs.1,956,393 and Kshs.71,530 respectively as disclosed in Note B and Note 9 to the financial statements. However, the balances were not supported with bank reconciliation statements and board of survey report. Further, cash withdrawals amounting to Kshs.1,235,290 were made without supporting documentation of how the amount was utilized.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "59877000"
+      ],
+      "quote": "Review of the fixed assets register revealed that the school had assets valued at Kshs.59,877,000. However, the asset register was incomplete as it did not disclose important details such as asset location, date of acquisition and unique identification code. Further, Management did not provide title documents for the land occupied by the school.",
+      "page": 18,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103343009",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10111203000011",
+      "page": 7
+    },
+    {
+      "bank": "ABSA",
+      "account_raw": "0132009708",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1266981185",
+      "page": 7
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "0410279919080",
+      "page": 7
+    }
+  ]
+}

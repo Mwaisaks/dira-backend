@@ -1,0 +1,170 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "47500",
+        "970700",
+        "923200"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and statement of cashflows revealed variances as detailed below; ... School Fund Income-Parents Contribution: Balance as per the statement of receipts and payments (Kshs) 47,500, Balance as per the statement of cashflows (Kshs) 970,700, Variance (Kshs) 923,200",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "177015",
+        "0",
+        "177015"
+      ],
+      "quote": "School Fund Income-Other Receipts: Balance as per the statement of receipts and payments (Kshs) 177,015, Balance as per the statement of cashflows (Kshs) 0, Variance (Kshs) 177,015",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "321145",
+        "343145",
+        "22000"
+      ],
+      "quote": "Payment for Tuition: Balance as per the statement of receipts and payments (Kshs) 321,145, Balance as per the statement of cashflows (Kshs) 343,145, Variance (Kshs) 22,000",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1575859",
+        "1965792",
+        "389933"
+      ],
+      "quote": "Payment for Operation: Balance as per the statement of receipts and payments (Kshs) 1,575,859, Balance as per the statement of cashflows (Kshs) 1,965,792, Variance (Kshs) 389,933",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "679150",
+        "735150",
+        "56000"
+      ],
+      "quote": "Boarding and School Fund Payments: Balance as per the statement of receipts and payments (Kshs) 679,150, Balance as per the statement of cashflows (Kshs) 735,150, Variance (Kshs) 56,000",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "24588850",
+        "24682705",
+        "93855"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accumulated funds balance brought forward of Kshs.24,588,850 which has been referenced to Note 12 instead of Note 13 to the financial statements. Further, Note 13 to the financial statements reflects balance of Kshs.24,682,705 resulting in unreconciled variance of Kshs.93,855.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "31366340"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.31,366,340 which has been referenced to Note 10 instead of Note 11 to the financial statements. Further, the balance is not supported with detailed analysis of students with school fees arrears.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "7106635"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.7,106,635 as disclosed in Note 12 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payable were not provided for audit. Further, payables balance includes a bank overdraft of Kshs.185,452. However, information on the activities funded was not provided for audit.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2102762",
+        "556000"
+      ],
+      "quote": "The statement of receipts and payments reflects government grants for operations of Kshs.2,102,762 as disclosed in Note 2 to the financial statements. The amount includes Kshs.556,000 which was to be transferred to the infrastructure account. However, the amount was not transferred as required by the Ministry of Education Circular Ref. No: MOE.HQS/3/13/3 dated 16 June, 2021 which directed that infrastructure grants as well as maintenance and improvement funds be transferred to the school infrastructure account fifteen days upon receipt of the funds in the operations account.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "40000"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding school funds payments of Kshs.679,150 as disclosed in Note 7 to the financial statements. The balance includes an amount of Kshs.40,000 to Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "874885"
+      ],
+      "quote": "Examination of payment vouchers relating to the period under review totalling to Kshs.874,885 revealed that the goods received were not accompanied by Inspection and Acceptance Committee reports contrary to requirement of Section 48 of the Public Procurement and Assets Disposal Act, 2015.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the Ministry of Education distributed textbooks to public secondary schools through Kenya Institute of Curriculum Development (KICD). Examination of records revealed that the School had one hundred and ninety-eight (198) excess books in store. Further, one hundred and sixteen (116) books were delivered to the Schools for subjects not offered in the School.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "2445494"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for tuition, operations and infrastructure totalling Kshs.2,445,494. Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the period, NEMIS reflected two hundred and seventy-five (275) students while records from the school management were not provided for audit verification.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.25,672,440 in respect of fixed assets which includes land with a nil balance. However, land ownership documents were not provided for audit.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the Board of Management held only one (1) meeting contrary to Section 6(1) of the Basic Education Act, 2013 which states that a Board of Management shall meet at least once every four months. Further, the minutes of the meeting held were not provided for audit review.",
+      "page": 22,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103263366",
+      "page": 6
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10111203000013",
+      "page": 6
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10111203000089",
+      "page": 6
+    }
+  ]
+}

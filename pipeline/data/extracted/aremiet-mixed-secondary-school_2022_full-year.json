@@ -1,0 +1,137 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the bank reconciliation statements for the four bank accounts held and maintained by the School were not provided for audit review. Further the school did not prepare board of survey report to confirm the reported balances.",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the supporting schedules, detailed ageing analysis, issued invoices and listing of the students with outstanding fees indicating how much each owes were not provided for audit review.",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Management did not provide the revenue ledger and schedules to support the balance.",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "examination of payment documents revealed that Management made payments of Kshs.345,075 on lunch program without proper support documents such as purchase requisitions, orders and delivery notes.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "30",
+        "34",
+        "44193"
+      ],
+      "quote": "Comparison of data from National Education Management and Information System (NEMIS) with the school records revealed that during the period of 22 April,2022, NEMIS reflected an enrolment of thirty-four (34) students while records from the School reflected thirty (30) students, resulting to an underfunding of the School by an amount of Kshs.44,193.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School did not have an approved School Improvement Plan",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School had not registered with the Office of the Data Protection Commissioner (ODPC) as a data controller and data processor",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "910800",
+        "295000",
+        "615800"
+      ],
+      "quote": "The statement of receipts and payments and Note 4 to the financial statements reflects\nschool fund income - parents' contribution receipts of Kshs.910,800. Review of the School\nfund bank account revealed that only Kshs.295,000 was banked during the year under\nreview, resulting in an unexplained shortfall of Kshs.615,800. This was contrary to\nRegulation 64(4) of the Public Finance Management (National Government)\nRegulations, 2015 which states that all public moneys collected by a receiver of revenue",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the statement of budgeted versus actual amounts does not reflect the total budget receipts and expenditures amounts of Kshs.997,000 and Kshs.1,002,000 resulting to a budgeted surplus of Kshs.1,340,000, and the total actual amounts on comparable basis of Kshs.999,541 and Kshs.1,051,354 respectively.",
+      "page": 20,
+      "confidence": 0.85
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "ownership documents for the land were not provided for audit review. In addition, the asset register lacked key details such as the date of acquisition, asset codes, and serial numbers",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "no evidence to confirm that the Board convened meetings during the year under review",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The School did not have a risk management policy",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the School had not constituted an internal audit unit",
+      "page": 22,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "K.C.B",
+      "account_raw": "1234735229",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1226156614",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "122289180",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "126015u674",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "041 028127 1 20",
+      "page": 8
+    }
+  ]
+}

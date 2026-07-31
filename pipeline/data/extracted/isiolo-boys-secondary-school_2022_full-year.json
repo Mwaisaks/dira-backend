@@ -1,0 +1,120 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1189954",
+        "893430",
+        "296524"
+      ],
+      "quote": "The statement of receipts and payments reflects payments for tuition amount of Kshs.1,189,954 as disclosed in Note 5 to the financial statements. However, review of supporting documents revealed payments of Kshs.893,430 resulting in unreconciled variance of Kshs.296,524.",
+      "page": 14,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "9266285",
+        "3365460",
+        "4112326",
+        "746866"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.9,266,285 as disclosed in Note 12 to the financial statements. Included in this balance is an amount of Kshs.3,365,460 in respect of trade creditors. However, casting of Annex 1, analysis of pending accounts payable - supply of goods indicated a balance of Kshs.4,112,326 resulting in unreconciled variance of Kshs.746,866.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "19784939",
+        "17772302",
+        "2012637"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accumulated fund balance brought forward of Kshs.19,784,939 while the previous year financial statements reflect a closing balance of Kshs.17,772,302 resulting in unreconciled variance of Kshs.2,012,637.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "830000"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding and school fund payments of Kshs.9,765,540 as disclosed in Note 7 to the financial statements. Included in the amount is expenditure of Kshs.830,000 in respect of foodstuffs whose supporting documents were not provided for audit.",
+      "page": 14,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "28538221"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts receivable balance of Kshs.30,625,455 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are receivables amounting to Kshs.28,538,221 which had been outstanding for more than one year.",
+      "page": 15,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "153000"
+      ],
+      "quote": "The statement of receipts and payments and Note 6 to the financial statements reflects payment for operations amount of Kshs.2,979,087. Included in the amount is an expenditure of Kshs.153,000 in respect of Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools. Further, the expenditure was not in the budget for the period under review.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4055690",
+        "1067000"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations of Kshs.4,055,690 as disclosed in Note 2 to the financial statements. Included in the amount is Kshs.1,067,000 disbursed for infrastructure activities but was used for operation activities contrary to the Ministry of Education Circular Ref. No: MOE/G1/9/11/44 dated 9 January,2008 and MOE.HQS/3/13/3 dated 16 June,2021 which directed that under the operations account, schools may seek authority from the County Education Boards to vire savings or surplus funds from one item to another, when it is absolutely necessary but no virement from the tuition and infrastructure account will be allowed.",
+      "page": 16,
+      "confidence": 0.85
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3587049"
+      ],
+      "quote": "The statement of financial assets and financial liabilities and as disclosed in Note 12 to the financial statements reflects payables balance of Kshs.9,266,285. However, included in the balance are trade payables balance of Kshs.3,587,049 which had been outstanding for more than one (1) year.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "100000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed asset register balance of Kshs.192,980,000 in respect of fixed assets which includes land with a balance of Kshs.100,000,000. However, land ownership documents were not provided for audit.",
+      "page": 17,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "",
+      "account_raw": "Tuition Account",
+      "page": 31
+    },
+    {
+      "bank": "",
+      "account_raw": "Operations Account",
+      "page": 31
+    },
+    {
+      "bank": "",
+      "account_raw": "School Fund Account/Boarding",
+      "page": 31
+    },
+    {
+      "bank": "",
+      "account_raw": "Savings Account",
+      "page": 31
+    },
+    {
+      "bank": "",
+      "account_raw": "Infrastructural Account",
+      "page": 31
+    }
+  ]
+}

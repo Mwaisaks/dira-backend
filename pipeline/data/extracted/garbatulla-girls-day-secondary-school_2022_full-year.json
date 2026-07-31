@@ -1,0 +1,63 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, the payments were not supported with the relevant supporting documents such as requisitions, local purchase orders, delivery notes, inspection reports and goods received notes.",
+      "page": 14,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, land ownership documents were not provided for audit.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, the Audit Committee only met once during the period under review. Further, the appointment letters and curriculum vitaes (CV) of the members of the Board were not provided for audit.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 16,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, during the year, Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements for the year ended 30 June, 2022 were submitted for audit on 20 May 2023, seven (7) months after the statutory deadline.",
+      "page": 15,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1270862510",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862618",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862790",
+      "page": 7
+    }
+  ]
+}

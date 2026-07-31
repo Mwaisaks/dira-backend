@@ -1,0 +1,205 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "31592718",
+        "32939954",
+        "1347236"
+      ],
+      "quote": "School fund income- parents contributions/ fees 31,592,718 32,939,954 1,347,236",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "15583396",
+        "15619899",
+        "36503"
+      ],
+      "quote": "Miscellaneous incomes 15,583,396 15,619,899 36,503",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1627163",
+        "1536458",
+        "90705"
+      ],
+      "quote": "Cash outflows for Tuition 1,627,163 1,536,458 90,705",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3759636",
+        "3850864",
+        "91228"
+      ],
+      "quote": "Cash outflows for operations 3,759,636 3,850,864 91,228",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2244495",
+        "3011776",
+        "767281"
+      ],
+      "quote": "Cash outflows for infrastructure 2,244,495 3,011,776 767,281",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "34810605",
+        "35109464",
+        "298859"
+      ],
+      "quote": "Cash outflows for Boarding and school fund payments 34,810,605 35,109,464 298,859",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "21006707"
+      ],
+      "quote": "The statement of assets and liabilities and Note 13 to the financial statements reflect accounts receivables balance of Kshs.21,006,707. Included in the balance is fees arrears amounting to Kshs.12,588,414 that was notably outstanding for more than one year.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "there was no policy on the impairment of long-standing fees arrears, casting doubt on the fair statement of the accounts receivable balance.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3727299",
+        "5916000"
+      ],
+      "quote": "The statement of receipts and payments and Note 2 to the financial statements reflect operations grants amount of Kshs.3,727,299 from the Ministry of Education credited to the operations bank account. The amount includes Kshs.5,916,000 that was transferred to the infrastructure account late by between forty-one (41) and one hundred and forty-one (141) days.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3011776",
+        "2243747",
+        "767281"
+      ],
+      "quote": "The statement of receipts and payments and Note 8 to the financial statements reflects infrastructure payments of Kshs.3,011,776.The amount includes payments amounting to Kshs.2,243,747 and Kshs.767,281 for renovation works on administration block in July 2023 and for the construction of a generator house in March 2024 respectively.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "292500"
+      ],
+      "quote": "The statement of receipts and payments and Note 9 to the financial statements reflects payments for boarding and school fund balance of Kshs.35,109,464 which include co-curricular funds totaling Kshs.292,500 transferred to Kenya Secondary School Heads Association.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review the school had not developed formal documented and tested emergency procedures.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "there were no documented evidence to show that there is a disaster recovery plan and a risk management policy/framework in place.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [],
+      "quote": "the National Education Management Information System (NEMIS) reported four hundred and sixty-one (461) students on average while the records maintained by the County Director of Education and school management had on average four hundred and seventy-eight (478) students, leading to an unexplained variance of seventeen (17) students.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "compared to the number of students, there were both shortfalls and excesses of 153 and 150 respectively in the different textbooks received by the school's science department and shortfall of 763 textbooks received by the language department.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "233254481",
+        "120000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.233,254,481 in respect of fixed assets which includes land valued at Kshs.120,000,000. However, land ownership document was not provided for audit verification.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "assets valuation of the schools fixed assets had not been done.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Physical verification carried out on the month of April, 2025 of the school's infrastructural facilities revealed inadequacy for the enrolled 467 students. The dormitories and dining hall designed for capacities of 320 and 300 students respectively were overstretched and resulted to overcrowding. Further, the School also had only 32 toilets which is below the recommended minimum of forty (40), posing sanitation and health risks and the School lacked a library thereby limiting students' access to learning resources and study spaces.",
+      "page": 26,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "CONSOLIDATED BANK",
+      "account_raw": "1011120000041",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED BANK",
+      "account_raw": "10111200000114",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED BANK",
+      "account_raw": "10111300000119",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED BANK",
+      "account_raw": "10111203000245",
+      "page": 8
+    },
+    {
+      "bank": "NATIONAL BANK",
+      "account_raw": "0102547458900",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "04102999422453",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410283630675",
+      "page": 8
+    }
+  ]
+}

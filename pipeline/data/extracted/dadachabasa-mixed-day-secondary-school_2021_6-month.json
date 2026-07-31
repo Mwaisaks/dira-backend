@@ -1,0 +1,73 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "261297"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations of Kshs.261,297 as disclosed in Note 2 to the financial statements. However, the amount was not supported with a detailed ledger containing the National Education Management Information System (NEMIS) student numbers, names, transaction descriptions, gender and the class details.",
+      "page": 13,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "533856",
+        "353600",
+        "180256"
+      ],
+      "quote": "The statement of budgeted versus actual amount reflects final budgeted receipts and expenditure of Kshs.533,856 and Kshs.353,600 respectively resulting to a surplus of Kshs.180,256. However, no explanation was given why the school board approved the unbalanced budget contrary to Regulation 33(c) of the Public Finance Management (National Government) Regulations, 2015 which requires the budget to be balanced.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "261297",
+        "144000"
+      ],
+      "quote": "The statement of receipts and payments reflects operations grants amount of Kshs.261,297 from the Ministry of Education credited in the operations bank account as disclosed in Note 2 to the financial statements. Included in the amount is Kshs.144,000 in respect of infrastructure grants which were not transferred to the infrastructure bank account for maintenance and improvement of the school's facilities as at 30 June, 2021.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "41688",
+        "261297",
+        "302985",
+        "1067760"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for tuition and capitation grants for operations amount of Kshs.41,688 and Kshs.261,297, respectively as disclosed in Notes 1 and Note 2 to the financial statements totalling Kshs.302,985. Comparison of data from National Education Management and information System (NEMIS) with School's records revealed that during the six-months period ended 30 June, 2021, NEMIS reflected thirty two (32) students while School's records had forty eight (48) students, resulting in an underfunding of the school by an amount of Kshs.1,067,760.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "9665050",
+        "2000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects a summary fixed assets register balance of Kshs.9,665,050 which includes land with a balance of Kshs.2,000,000. However, land ownership documents were not provided for audit.",
+      "page": 16,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000205",
+      "page": 6
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000206",
+      "page": 6
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000203",
+      "page": 6
+    }
+  ]
+}

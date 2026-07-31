@@ -1,0 +1,107 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "277033",
+        "247053",
+        "29980"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding and school fund payments amounting to Kshs.277,033 as disclosed in Note 9 to the financial statements. However, the supporting ledger for the meals account reflects Kshs.247,053 resulting in an unreconciled variance of Kshs.29,980.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "50000"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts payables balance of Kshs.50,000 as disclosed in Note 14 to the financial statements. However, detailed ageing analysis and reconciliation showing opening balances, additions, payments, and outstanding amounts were not provided for audit verification.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "304000",
+        "105000",
+        "199000"
+      ],
+      "quote": "Included in the amount is Kshs.304,000 in respect of infrastructure grants which were to be transferred to the infrastructure account for maintenance and improvement of the school's facilities. However, only Kshs.105,000 was transferred to infrastructure bank account, leaving a balance of Kshs.199,000 as at 30 June,2023.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1469301",
+        "1353000",
+        "116301"
+      ],
+      "quote": "The statement of budgeted versus actual amounts reflects final budgeted receipts and expenditure of Kshs.1,469,301 and Kshs.1,353,000 respectively resulting to a deficit of Kshs.116,301.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8500"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.8,500 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "199981",
+        "909217",
+        "105000",
+        "1214198",
+        "2335725",
+        "1121527"
+      ],
+      "quote": "HQS/3/13/3 dated 16 June, 2021 which directed that infrastructure grants as well as maintenance and improvement funds should be transferred to the school infrastructure account fifteen (15) days upon receipt of the funds in the operations account. ln the circumstances, Management was in breach of the Ministry of Education Guidelines. 2. Unbalanced Budget The statement of budgeted versus actual amounts reflects final budgeted receipts and expenditure of Kshs.1,469,301 and Kshs.1,353,000 respectively resulting to a deficit of Kshs.116,301. However, no explanation was given why the School Board approved the unbalanced budget contrary to Regulation 33(c) of the Public Finance Management (National Government) Regulations, 2015 which requires the budget to be balanced. ln the circumstances, Management was in breach of the law. 3. lrregular Transfer of Funds to Kenya Secondary School Heads Association The statement of receipts and payments reflects an amount of Kshs.946,850 in payments for operations as disclosed in Note 7 to the financial statements. lncluded in the expenditure is an amount of Kshs.8,500 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools. ln the circumstances, value for money transferred to KESSHA amounting to Kshs.8,500 could not be confirmed. 4. Unconfirmed Student Enrolment Data The statement of receipts and payments reflects capitation grants for tuition, capitation grants for operations and infrastructure grants amounts of Kshs.199,981, Kshs.909,217 and Kshs.105,000, respectively as disclosed in Note 1 , Note 2 and Note 3 to the financial statements totalling Kshs.1 ,214,198 received for 105 students as per the National Education Management lnformation System (NEMIS) records. However, based on the approved capitation rate of Kshs.22,245 per learner, the expected capitation funding for 105 learners should have amounted to Kshs.2,335,725 resulting in an underfunding of Kshs.1 ,121,527. ln the circumstances, under-funding of the school may have affected service delivery to the students. Report of the Auditor-General on Doda",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "10490000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects a summary fixed assets register balance of Kshs.10,490,000. However, physical inspection and review of available records established that the School occupies a 43-hectare parcel of land whose ownership documents were not provided for audit verification.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not receive textbooks from the Ministry of Education and had been relying on borrowed textbooks from neighbouring schools.",
+      "page": 17,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000205",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000206",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111203000203",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated Bank of Kenya",
+      "account_raw": "10111301000640",
+      "page": 7
+    }
+  ]
+}

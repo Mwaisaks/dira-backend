@@ -1,0 +1,142 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "8993312",
+        "9466634",
+        "473322"
+      ],
+      "quote": "The statement of budgeted versus actual amounts reflects total actual expenditure on comparable basis of Kshs.8,993,312 while the statement of receipts and payments reflects total expenditure of Kshs.9,466,634 resulting in unreconciled variance of Kshs.473,322.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "386528",
+        "3664101",
+        "3277573"
+      ],
+      "quote": "Further, the statement of cashflows reflects cash and cash equivalents at the beginning of the year of Kshs.386,528 while the statement of financial assets and financial liabilities reflects a cash and cash equivalents balance of Kshs.3,664,101 resulting in unreconciled variance of Kshs.3,277,573.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "35300993"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivables balance of Kshs.35,300,993 as disclosed in Note 1'1 to the financial statements. However, the balance is not supported with detailed analysis of students with school fees arrears.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "11004816"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payables balance of Kshs.11,004,816 as disclosed in Note 12 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payable were not provided for audit.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3947330",
+        "1760500"
+      ],
+      "quote": "The statement of receipts and payments reflects government grants for operations of Kshs.3,947,330 as disclosed in Note 2 to the financial statements. The amount includes Kshs.1,760,500 which was to be transferred to the infrastructure account. However, the amount was not transferred as required by the Ministry of Education Circular Ref. No: MOE.HQS/3/13/3 dated 16 June,202'l which directed that infrastructure grants as well as maintenance and improvement funds be transferred to the school infrastructure account fifteen days upon receipt of the funds in the operations account.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "496000"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding school funds payments of Kshs.4,332,496 as disclosed in Note 7 to the financial statements. The balance includes an amount of Kshs.496,000 paid to Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "152000"
+      ],
+      "quote": "In the circumstances, value for money transferred to KESSHA amounting to Kshs.152,000 could not be confirmed.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "436863"
+      ],
+      "quote": "Examination of payment vouchers relating to the year under review totalling to Kshs.4,36,863 revealed that the goods received were not accompanied by lnspection and Acceptance Committee reports contrary to requirement of Section 48 of the Public Procurement and Assets DisposalAct, 2015.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School lmprovement plan, contrary to Section 2.2 of lhe Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "4859038"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for tuition, operations and infrastructure totalling Kshs.4,859,038. Comparison of data from National Education Management lnformation System (NEMIS) with records from the County Director of Education revealed that during the financial year, NEMIS reflected two hundred and seventy (270) students while records from the school management were not provided for audit verification.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 26 October,2023 instead of the statutory deadline of 30 September 2022.fhis was contrary to the Ministry of Education circular Ref.MOE/DSAS|FlNl17l1l17 dated 19 August, 2021 which stated that the School's financial statements should be ready by 30 September, 2021 in compliance which Section 81 of the Public Finance Managemenl Acl, 2012 on preparation of the financial statements.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Examination of records revealed that the School had one hundred and ninety-eight (198) excess books in store. Further, one hundred and sixteen (116) books were delivered to the Schools for subjects not offered in the School.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.25,672,440 in respect of fixed assets which includes land with nil balance. However, land ownership documents were not provided for audit review.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the Board of Management held only one (1) meeting contrary to Section 6(1) of the Basic Education Act, 2013 which states that a Board of Management shall meet at least once every four months. Further, the minutes of the meeting held were not provided for audit review.",
+      "page": 22,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1 1 03263366",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10 1 1 t 2030000 13",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "I 0 I I 1203000089",
+      "page": 7
+    }
+  ]
+}

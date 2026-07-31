@@ -1,0 +1,101 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "6624533",
+        "5504281",
+        "1120252"
+      ],
+      "quote": "Review of financial statements submitted for audit revealed variances between the balances reflected in the statement of receipts and payments and balances in the cashflow statement as detailed below; ... School Fund Income-Parents Contribution ... Balance as per the Statement of Receipts and Payments (Kshs) 6,624,533 ... Balance as per the statement of Cash Flows (Kshs) 5,504,281 ... Variance (Kshs) 1,120,252",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "5573736",
+        "5471216",
+        "102520"
+      ],
+      "quote": "Review of financial statements submitted for audit revealed variances between the balances reflected in the statement of receipts and payments and balances in the cashflow statement as detailed below; ... Boarding and School Fund Payments ... Balance as per the Statement of Receipts and Payments (Kshs) 5,573,736 ... Balance as per the statement of Cash Flows (Kshs) 5,471,216 ... Variance (Kshs) 102,520",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "5214606",
+        "3377888"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivables balance of Kshs.5,214,606 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are receivables amounting to Kshs.3,377,888 which had been outstanding for more than two years.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "26000"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.26,000 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement Plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "185",
+        "216",
+        "689564"
+      ],
+      "quote": "Comparison of data from National Education Management and Information System (NEMIS) with records from the County Director of Education revealed that during the financial year 2021/2022, NEMIS reflected one hundred and eighty-five (185) students while records from the County Director of Education had two hundred and sixteen (216) students, resulting to unregistered thirty-one (31) students. ... The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.689,564.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of internal control system in place revealed that the School lacked crucial institutional policies, manuals and documents on key functional areas including Human Resource Policy and Procedures Manual, up to date approved organizational chart, Disaster Recovery Plan or Business Continuity Plan and Assets Management Policy. Further, the School did not have an approved IT Policy for governance and management of its ICT resources and there was no ICT Steering Committee in place to assist in the development of ICT Policy framework.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.39,442,280 in respect of fixed assets which includes land with a balance of Kshs.8,000,000. However, land ownership documents were not provided for audit.",
+      "page": 21,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410261545569",
+      "page": 7
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886476",
+      "page": 7
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886516",
+      "page": 7
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "01410266863845",
+      "page": 7
+    }
+  ]
+}

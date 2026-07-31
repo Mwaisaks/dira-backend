@@ -1,0 +1,144 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "147000"
+      ],
+      "quote": "The statement of financial performance reflects miscellaneous income of Kshs.147,000 as disclosed in Note 5 to the financial statements. However, supporting documentation including the general ledger, payment vouchers, and trial balance was not provided for audit.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "148305"
+      ],
+      "quote": "The statement of financial performance reflects infrastructure payments of Kshs.148,305 as disclosed in Note 8 to the financial statements. However, supporting documentation including the general ledger, payment vouchers, and trial balance was not provided for audit.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1464000",
+        "360000",
+        "1104000"
+      ],
+      "quote": "The statement of receipts and payments reflects school fund income from parents' contributions amounting to Kshs.1,464,000 as disclosed in Note 4 to the financial statements. However, Note 4 reflects Kshs.360,000, resulting in an unexplained variance of Kshs.1,104,000.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1104000",
+        "360000"
+      ],
+      "quote": "Further, the provided supporting ledger and schedules totaled Kshs.1,104,000 resulting in an unexplained variance of Kshs.360,000.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "360000"
+      ],
+      "quote": "Further, school fund income amounting to Kshs.360,000 was not supported by receipt vouchers or a detailed ledger capturing key particulars such as NEMIS numbers, student names, transaction descriptions, amounts received, gender, and class/stream.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1204917"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts receivables balance of Kshs.1,204,917 in respect of fees arrears as disclosed in Note 13 to the financial statements. However, the supporting schedules, detailed aging analysis and issued invoices were not provided for audit review.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1204917"
+      ],
+      "quote": "Further included in the balance is accounts receivables balance of Kshs.1,204,917 which had been outstanding for more than one (1) year. However, there was no ageing analysis and policy on the impairment of long outstanding fees arrears casting doubt on fair statement and full recoverability of the accounts receivables balance.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "337000",
+        "140000",
+        "197000"
+      ],
+      "quote": "Included in the amount is Kshs.337,000 in respect of infrastructure grants which were to be transferred to the infrastructure bank account for maintenance and improvement of the school's facilities. However, only Kshs.140,000 was transferred to the infrastructure account, leaving a balance of Kshs.197,000 as at 30 June, 2025.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "377215",
+        "1451822",
+        "140000",
+        "1969038",
+        "122",
+        "2713890",
+        "744853"
+      ],
+      "quote": "The statement of financial performance reflects capitation grants for tuition, capitation grants for operations and capitation grants for infrastructure amount of Kshs.377,215, Kshs.1,451,822 and Kshs.140,000 respectively as disclosed in Notes 1, Note 2 and Note 3 to the financial statements totaling to Kshs.1,969,038 received for 122 students as per the National Education Management Information System (NEMIS) records. Based on the approved capitation rate of Kshs.22,245 per learner, the expected capitation funding for 122 learners should have amounted to Kshs.2,713,890 resulting in an underfunding of Kshs.744,853.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "170800",
+        "25080"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts payables balance of Kshs.170,800 as disclosed in Note 14 to the financial statements. Included in the balance are unremitted statutory deductions amounting to Kshs.25,080 relating to Pay As You Earn (PAYE), Social Health Authority (SHA) contributions, and National Social Security Fund (NSSF) contributions, which had not been remitted as required by law.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "10791850"
+      ],
+      "quote": "Annex 2 to the financial statements reflects a summary fixed assets register balance of Kshs.10,791,850. However, physical inspection and review of available records established that the School occupies a 43-hectare parcel of land for which no title deed or ownership documentation was provided for audit verification.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of correspondences revealed that the School had not received textbooks from the Ministry of Education since the year 2020.",
+      "page": 22,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111203000206",
+      "page": 8
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111203000205",
+      "page": 8
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111203000203",
+      "page": 8
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "10111203000309",
+      "page": 8
+    }
+  ]
+}

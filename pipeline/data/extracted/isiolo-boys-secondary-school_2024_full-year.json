@@ -1,0 +1,267 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "10938318",
+        "10099892",
+        "838426"
+      ],
+      "quote": "Review of the statement of cash flows and the statement of receipts and payments balances revealed the following unexplained variances: ... School Fund Income 10,938,318 10,099,892 838,426",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "967893",
+        "605748",
+        "362748"
+      ],
+      "quote": "Review of the statement of cash flows and the statement of receipts and payments balances revealed the following unexplained variances: ... Tuition Payments 967,893 605,748 362,748",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2689424",
+        "2929074",
+        "-239600"
+      ],
+      "quote": "Review of the statement of cash flows and the statement of receipts and payments balances revealed the following unexplained variances: ... Operations Payments 2,689,424 2,929,074 (239,600)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11122732",
+        "10616196",
+        "506536"
+      ],
+      "quote": "Review of the statement of cash flows and the statement of receipts and payments balances revealed the following unexplained variances: ... Boarding Payments 11,122,732 10,616,196 506,536",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "421206",
+        "451206",
+        "30000"
+      ],
+      "quote": "Review of Note 14 under the prepaid fees reflected an opening balance of Kshs.421,206 instead of Kshs.451,206 as contained in the previous year audited financial statements resulting in unexplained variance of Kshs.30,000.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "402893"
+      ],
+      "quote": "The statement of receipts and payments and Note 6 to the financial statements reflect tuition payments amount Kshs.967,893. However, payments amounting to Kshs.402,893 were not supported by vote book commitments and corresponding supporting schedules.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "185400"
+      ],
+      "quote": "Review of the operations account, payments, and bank statements revealed that expenditure totaling Kshs.185,400 were incurred on purchase of contracted goods/services. However, the expenditures were not supported with evidence of procurement procedures applied, requisition, quotations, order, invoices, delivery notes, and inspection and acceptance reports.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2489374"
+      ],
+      "quote": "Further, operations expenditure amounting to Kshs.2,489,374 was categorized as 'other votes' in Note 7 to the financial statements and not specified as required in the reporting template.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "35277929"
+      ],
+      "quote": "The statement of assets and liabilities and Note 13 to the financial statements reflect accounts receivables balance of Kshs.35,277,929 in respect of fees arrears. However, included in the balance is an amount of Kshs.25,420,748, which had been outstanding for more than three (3) years. Further, Management did not provide the list and fees statements of students owing the institution and evidence of efforts to recover the outstanding receivables. In addition, there was no policy on the impairment of long outstanding fees arrears casting doubt on the fair statement of the accounts receivables.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "11572594"
+      ],
+      "quote": "The statement of assets and liabilities and Note 14 of the financial statements reflect pending accounts payables amounting to Kshs.11,572,594. However, trade creditors amounting to Kshs.11,359,314 were not supported with schedules, invoices, delivery notes and stores' issues and receipts notes.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "7025255"
+      ],
+      "quote": "Further, payables amounting to Kshs.7,025,255 had been outstanding for more than two (2) years and did not form the first charge during the period as required of Regulation 42 (1)(b) of the Public Finance Management (National Government) Regulations, 2015.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "2695927",
+        "3320777",
+        "624850"
+      ],
+      "quote": "The statement of receipts and payments and Notes 1 and 2 to the financial statements reflect government grants for tuition and operations of Kshs.597,530 and Kshs.2,098,397 respectively totalling Kshs.2,695,927 . However, the Ministry of Education records indicate that a total of Kshs.3,320,777 was disbursed to the School, resulting in an unexplained variance of Kshs.624,850.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3052497",
+        "2098397",
+        "954100"
+      ],
+      "quote": "Further, the School's performance summary report disclosed capitation grants for operations of Kshs.3,052,497, while the statements of receipts and payments reflect Kshs.2,098,397, resulting in an additional unexplained variance of Kshs.954,100.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the Board of Management (BOM) records and minutes of various committee meetings held during the year revealed that there was no evidence that Management submitted the required annual report on governance to the Director of Basic Education, contrary to Section 60 of the Basic Education Act, 2013",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of budgeted versus actual amounts reflects budgeted total income of Kshs.16,179,700 and total budgeted expenditure of Kshs.17,058,990 resulting in an unbalanced budget by Kshs.879,290.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, during the year, Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School Management did not implement the E-Procurement system nor comply with the requirements of Executive Order No. 2 of 2018",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2954100"
+      ],
+      "quote": "The statement of receipts and payments and Note 3 to the financial statements reflect government grants on infrastructure of Kshs.2,954,100. However, the audit revealed that these funds were not transferred to the designated school infrastructure account as required by the Ministry of Education Circular Ref. No: MOE.HQS/3/13/3 dated 16 June, 2021.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2000000"
+      ],
+      "quote": "Further, it was noted that the School did not utilize the Economic Stimulus Infrastructure Grant totaling Kshs.2,000,000 which had been transferred to the School for infrastructure development purposes.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "240000"
+      ],
+      "quote": "Included in this amount is Kshs.240,000 that was irregularly transferred from the infrastructure bank account to the school fund.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "258000"
+      ],
+      "quote": "Included in this balance is Kshs.258,000 paid to the Kenya Secondary School Heads Association (KESSHA), an entity that operates as a private body and is not subject to the provisions of the Public Finance Management (PFM) Act, 2012 or other applicable public finance regulations.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The school had not established a functional procurement unit to oversee procurement activities contrary to Regulation 24(1) of the Public Procurement and Assets Disposal Regulations, 2020",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "359782"
+      ],
+      "quote": "However, audit review revealed that statutory deductions amounting to Kshs.359,782 in respect of NSSF and NHIF were not remitted during the year under review.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [],
+      "quote": "records from the National Education Management Information System (NEMIS) and the County Director of Education indicated a student enrolment of one hundred and eighty-seven (187) students while School's records indicated a total enrolment of three hundred and thirty-three (333) students, resulting in an unexplained variance of one hundred and forty-six (146) students.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the School's IT governance and control structures revealed lack of, an IT Strategy Committee or an IT Steering Committee, documented disaster recovery and management policies, fire suppression systems to safeguard IT infrastructure, Business Continuity Plan (BCP) or IT Continuity Plan to ensure the continuity of operations in the event of a disruption and an accounting software system to manage key financial functions such as accounts payable, receivables, general ledger, invoicing, and asset management",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Audit review revealed that the School did not maintain a detailed fixed asset register capturing key details: asset description, serial numbers, acquisition cost, funding source, location, status, and custodian. Further, Management did not provide ownership documents for verification in respect of land valued at Kshs.100,000,000 and motor vehicles valued at Kshs.2,700,000.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1348000"
+      ],
+      "quote": "review of the bank statements for the period 9 October, 2023 to 22 June, 2024 revealed ten (10) cheque withdrawals amounting to Kshs.1,348,000. Out of these, Kshs.1,254,000 was indicated as office expenses. It was noted that these cash withdrawals were not supported by key documentation, including requisitions, approvals, and clear justifications for the expenditures incurred.",
+      "page": 24,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "EQUITY BANK LIMITED ISIOLO",
+      "account_raw": "041029148596",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY BANK LIMITED ISIOLO",
+      "account_raw": "0410291811087",
+      "page": 9
+    },
+    {
+      "bank": "CONSOLIDATED BANK LIMITED ISIOLO",
+      "account_raw": "10111200000276",
+      "page": 9
+    },
+    {
+      "bank": "CONSOLIDATED BANK LIMITED ISIOLO",
+      "account_raw": "1011203000194",
+      "page": 9
+    }
+  ]
+}

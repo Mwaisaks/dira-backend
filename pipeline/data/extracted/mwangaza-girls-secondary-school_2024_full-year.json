@@ -1,0 +1,171 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4195650",
+        "4352045",
+        "156395"
+      ],
+      "quote": "The statement of receipts and payments reflects operations and boarding schoolfund expenditure amounts of Kshs.4,195,650 and Kshs.4,572,878 respectively as disclosed in Note 7 and Note 9 to the financialstatements. However, the amounts vary with balances of Kshs.4,352,045 and Kshs.4,489,225 for operations and school fund respectively reflected in the ledger and trial balance, resulting in unexplained and unreconciled variances of Kshs.156,395 and Kshs.83,653.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4572878",
+        "4489225",
+        "83653"
+      ],
+      "quote": "The statement of receipts and payments reflects operations and boarding schoolfund expenditure amounts of Kshs.4,195,650 and Kshs.4,572,878 respectively as disclosed in Note 7 and Note 9 to the financialstatements. However, the amounts vary with balances of Kshs.4,352,045 and Kshs.4,489,225 for operations and school fund respectively reflected in the ledger and trial balance, resulting in unexplained and unreconciled variances of Kshs.156,395 and Kshs.83,653.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "3986872",
+        "4827872",
+        "841000"
+      ],
+      "quote": "ion grants for operations and\ninfrastructure amounts of Kshs.3,986,872 and Kshs.841,000 as disclosed in Note 2\nand Note 3 to the financialstatements. Review of the National Education Management\nlnformation System (NEMIS) capitation disbursements made to the School reflects\ncapitation grants for operations and infrastructure amounts of Kshs.4,827,872 and\nKshs.1 ,579,300 respectively, resulting in unexplained variances of Kshs.841 ,000 and\nKshs.738,300.\nln the circumstances, the accuracy of capitation grants for operations and\ninfrastructure amounting to Kshs.3,986,872 and Kshs.841,000 respectively could not",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "841000",
+        "1579300",
+        "738300"
+      ],
+      "quote": "Review of the National Education Management Information System (NEMIS) capitation disbursements made to the School reflects capitation grants for operations and infrastructure amounts of Kshs.4,827,872 and Kshs.1,579,300 respectively, resulting in unexplained variances of Kshs.841,000 and Kshs.738,300.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1271169"
+      ],
+      "quote": "The statement of assets and liabilities reflects cash and cash equivalents balance of Kshs.1,271,169 which, as disclosed in Note 10 and Note to the financial statements, comprises of bank balances of Kshs.1,140,279 held in eight (8) bank accounts and cash in hand balance of Kshs.130,890. However, the bank balances were not supported by bank reconciliation statements while the cash in hand was not supported by a board of survey report.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "22442558",
+        "10709705",
+        "11732853"
+      ],
+      "quote": "The statement of receipts and payments reflects total receipts and payments of Kshs.22,442,558 and Kshs.21,306,067. However, the statement of budgeted versus actual amounts reflects actual receipts of Kshs.10,709,705 and actual expenditure of Kshs.11,285,233 resulting in unexplained variances of Kshs.11,732,853 and Kshs.10,020,834 respectively.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "21306067",
+        "11285233",
+        "10020834"
+      ],
+      "quote": "The statement of receipts and payments reflects total receipts and payments of Kshs.22,442,558 and Kshs.21,306,067. However, the statement of budgeted versus actual amounts reflects actual receipts of Kshs.10,709,705 and actual expenditure of Kshs.11,285,233 resulting in unexplained variances of Kshs.11,732,853 and Kshs.10,020,834 respectively.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "74850"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.74,850 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "735073"
+      ],
+      "quote": "Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the financial year, NEMIS reflected one thousand two hundred and twenty-six (1,226) students while records from the School had one thousand and thirty-seven (1,037) students, resulting in an overfunding of the School by an amount of Kshs.735,073.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "841000"
+      ],
+      "quote": "Note 3 to the financial statements reflects infrastructure grants amount of Kshs.841,000 from the Ministry of Education credited in the operations bank account. The total amount of Kshs.841,000 was not transferred within fifteen (15) days contrary to the Ministry of Education Circular Ref. No: MOE HQS 311313,2021 which directed that infrastructure grants as well as maintenance and improvement funds should be transferred to the school infrastructure account fifteen (15) days upon receipt of the funds in the operations account.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements presented for audit did not include all information provided in the format prescribed and published by the Public Sector Accounting Standards Board (PSASB) as follows; i. The statement of cash flows was not referenced to explanatory notes for some items. ii. Commentary on significant over/under budget utilization was not included on the statement of budgeted vs actual amounts.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2825876"
+      ],
+      "quote": "Included in the balance is accounts receivable balance of Kshs.2,825,876 which had been outstanding for more than two (2) years casting doubt on full recoverability of the accounts receivables balance.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets balance of Kshs.28,194,716 which includes land with a nil balance. However, land ownership documents were not provided for audit. Further, Management did not prepare an updated fixed asset register and the assets were not tagged.",
+      "page": 22,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1179841433",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841360",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1171376383",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "260832260",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841557",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279866443",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410279604294",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410284750476",
+      "page": 9
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2864633",
+        "2093100",
+        "771533"
+      ],
+      "quote": "The opening balances for the financial year 2022/2023 in the financial statements differed with those recorded in the Notes to the financial statements: ... School Fund Income - Parents Contribution (Note 3) 2,864,633 2,093,100 771,533",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "310850",
+        "218520",
+        "92330"
+      ],
+      "quote": "The opening balances for the financial year 2022/2023 in the financial statements differed with those recorded in the Notes to the financial statements: ... Payments for Tuition 310,850 218,520 92,330",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1078473",
+        "1601491",
+        "523018"
+      ],
+      "quote": "The opening balances for the financial year 2022/2023 in the financial statements differed with those recorded in the Notes to the financial statements: ... Payments for Operations 1,078,473 1,601,491 (523,018)",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3049243",
+        "1519392",
+        "1529851"
+      ],
+      "quote": "The opening balances for the financial year 2022/2023 in the financial statements differed with those recorded in the Notes to the financial statements: ... Boarding and School Fund Payments 3,049,243 1,519,392 '1,529,851",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "15751389",
+        "17382817",
+        "1631428"
+      ],
+      "quote": "The opening balances for the financial year 2022/2023 in the financial statements differed with those recorded in the Notes to the financial statements: ... Accumulated Fund balance brought forward 15,751,389 17,382,817 (1,631,428)",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "249020",
+        "259499",
+        "10479"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... Capitation Grant for Tuition 249,020 259,499 (10,479)",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1206237",
+        "1223333",
+        "17096"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... Capitation Grants for Operations 1,206,237 1,223,333 (17,096)",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3121950",
+        "1751650",
+        "1370300"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... School Fund Income - Parents' Contribution 3,121,950 1,751,650 1,370,300",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "158130",
+        "164130",
+        "6000"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... Payments for Tuition 158,130 164,130 (6,000)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "905924",
+        "1750477",
+        "844553"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... Payments for Operations 905,924 1,750,477 (844,553)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3362705",
+        "2507658",
+        "855047"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of receipts and payments, resulting in unexplained variances as shown below: ... Boarding and School Fund 3,362,705 2,507,658 855,047",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "249020",
+        "259499",
+        "10479"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... Capitation Grant for Tuition 249,020 259,499 (10,479)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1206237",
+        "1223333",
+        "17096"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... Capitation Grants for Operations 1,206,237 1,223,333 (17,096)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3121950",
+        "1751650",
+        "1370300"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... School Fund Income - Parents' Contribution 3,121,950 1,751,650 1,370,300",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "158130",
+        "164130",
+        "6000"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... Payments for Tuition 158,130 164,130 (6,000)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "905924",
+        "1750477",
+        "844553"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... Payments for Operations 905,924 1,750,477 (844,553)",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3362705",
+        "2507658",
+        "855047"
+      ],
+      "quote": "The actual amounts reported in the statement of budgeted versus actual amounts differ from the actual amounts disclosed in the statement of cash flows, resulting in unexplained variances as shown below; ... Boarding and School Fund 3,362,705 2,507,658 855,047",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "15044702"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 11 to the financial statements reflects accounts receivable balance of Kshs.15,044,702. However, the supporting schedules, detailed aging analysis, issued invoices and listing of the students with outstanding fees indicating how much each owes the school were not provided for audit review.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1254335"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 10 to the financial statements reflect an amount of Kshs.1,254,335 with respect to bank accounts. However, the school did not maintain a cashbook for the infrastructure account.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1254335"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed under Note 8 to the financial statements, reflects a balance of Kshs.1,254,335 in respect of bank accounts as at 30 June, 2024. However, a review of the school bankers as presented in the financial statements revealed that the school maintained an NG-CDF account at Equity Bank and whose balance was not disclosed.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "8311"
+      ],
+      "quote": "Comparison of data from National Education Management and Information System (NEMIS) with the school records revealed that during the period of 24 June,2024, NEMIS reflected 13 students while records from the school had 111 students, resulting to an overfunding of the school by an amount of Kshs.8,311",
+      "page": 20,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "393100",
+        "124300",
+        "268800"
+      ],
+      "quote": "Included in the amount is Kshs.393,100 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the school's facilities. However, only Kshs.124,300 was transferred to infrastructure account, leaving a balance of Kshs.268,800 as at 30 June,2024.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The school did not have an established procurement function managed by qualified procurement professional as required under Section 47(2) of the Public Procurement and Asset Disposal Act, 2015",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year, the Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Audit review established that the Merti Secondary School had not registered with the Office of the Data Protection Commissioner (ODPC) as a data controller and data processor",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "11900"
+      ],
+      "quote": "Included in this expenditure is an amount of Kshs.11,900 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Audit review established that the school did not have an approved salary structure for supporting staff, an approved staff establishment, or a formal scheme of service for Board of Management teachers outlining job descriptions, qualifications and recruitment standards.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "60098045"
+      ],
+      "quote": "Annex 2 to the financial statements on the summary of the fixed assets register reflect a balance of Kshs.60,098,045. However, review of the detailed fixed assets register revealed that school land had not been valued and ownership documents were not provided for audit. In addition, the register lacked critical details such as cost, date of acquisition, asset codes, and serial numbers.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Audit review established that the school majorly relies on manual systems for transaction processing and record keeping.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "audit review revealed that no evidence was provided to confirm that any of these committees held meetings during the year under review.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the Board of Management convened only one meeting, held on 11 October, 2023 thereby limiting its ability to provide strategic direction, ensure accountability, and effectively oversee the operations of the school.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "audit established that Merti Secondary School had not put in place adequate policies, procedures, and oversight mechanisms to prevent discrimination on the basis of ethnicity, race, or national origin in procurement, recruitment, promotions, and service delivery.",
+      "page": 24,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103343009",
+      "page": 9
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10111203000011",
+      "page": 9
+    },
+    {
+      "bank": "ABSA",
+      "account_raw": "0132009708",
+      "page": 9
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1266987185",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "0410279919080",
+      "page": 9
+    }
+  ]
+}

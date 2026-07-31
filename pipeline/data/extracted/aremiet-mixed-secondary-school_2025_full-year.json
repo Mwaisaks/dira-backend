@@ -1,0 +1,80 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School lmprovement Plan, contrary to Section 2.2 of the Ministry of Education Operation Manual, 2019 for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School had not registered with the Office of the Data Protection Commissioner (ODPC) as a data controller and data processor contrary to Regulation 18 of the Data Protection Regulations, 2021 which states that all entities collecting, processing, and storing personal data of staff, service providers must be registered.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the financial statements submitted for audit and the board of management documents revealed no evidence showing that the board of management met during the year under review, contrary to Section 6(1) of the Basic Education Act, 2013, which states that a board of management shall meet at least once in every four months.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Further, the board established the Academic Committee, Discipline and Welfare Committee, Audit Committee and, Finance, Procurement and General-purpose Committee, but there were no records such as attendance registers or minutes of the meetings provided to prove that the committees met during the year under review as indicated in the financial statements.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School lacked an internal audit unit as required by Regulation 166(1) and (2) of the Public Finance Management (National Government) Regulations, 2015 which states that, the internal audit unit of a National Government entity to assess effectiveness of the school through an internal performance appraisal commenting on its effectiveness in the annual report to The National Treasury.",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The School did not have a risk management policy, contrary to Regulation 165(1) of the Public Finance Management (National Government) Regulations, 2015 which requires accounting officers to ensure that government entities develop a risk management strategy, which include fraud prevention mechanisms; and a system of risk management and internal control that builds robust business operations.",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Audit review noted that the School relied on manual systems for processing and records keeping in recording of school income and payments and is thus exposed to risks associated with manual records keeping such as errors in processing, inaccurate financial reporting, manipulation of records and lack of data integrity and confidentiality.",
+      "page": 23,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "K.C.B",
+      "account_raw": "1234735229",
+      "page": 9
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1226156614",
+      "page": 9
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "122289180",
+      "page": 9
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1260150674",
+      "page": 9
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "04102856407 49",
+      "page": 9
+    }
+  ]
+}

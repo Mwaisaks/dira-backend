@@ -1,0 +1,127 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "6210902",
+        "6144966",
+        "6157402",
+        "6308407",
+        "53500",
+        "163441"
+      ],
+      "quote": "The statement of budgeted versus actual amounts reflects actual total receipts and expenditure on comparable basis of Kshs.6,210,902 and Kshs.6,144,966 respectively while the statement of receipts and payments reflects total receipts and payments of Kshs.6,157,402 and Kshs.6,308,407 respectively resulting in unreconciled variances of Kshs.53,500 and Kshs.163,441.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "37255530"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.37,255,530 as disclosed in Note 12 to the financial statements. However, the balance is not supported with detailed analysis of students with school fees arrears.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "12959353"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.12,959,353 as disclosed in Note 13 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payable were not provided for audit.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2046528",
+        "1317000"
+      ],
+      "quote": "The statement of receipts and payments reflects government grants for operations of Kshs.2,046,528 as disclosed in Note 2 to the financial statements. The amount includes Kshs.1,317,000 which was to be transferred to the infrastructure account. However, the amount was not transferred as required by the Ministry of Education Circular Ref. No: MOE.HQS/3/13/3 dated 16 June,2021 which directed that infrastructure grants as well as maintenance and improvement funds be transferred to the school infrastructure account fifteen days upon receipt of the funds in the operations account.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "127000"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding school funds payments of Kshs.3,066,194 as disclosed in Note 8 to the financial statements. The balance includes an amount of Kshs.127,000 to Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3019267"
+      ],
+      "quote": "Examination of Payment vouchers relating to the year under review totalling to Kshs.3,019,267 revealed that the goods received were not accompanied by Inspection and Acceptance Committee Reports contrary to requirement of Section 48 of the Public Procurement and Assets Disposal Act, 2015.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 8 April, 2024 instead of the statutory deadline of 30 September 2023.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "3760132"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for tuition, operations and infrastructure totalling Kshs.3,760,132. Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the financial year, NEMIS reflected two hundred and thirty-eight (238) students while records from the school management were not provided for verification.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, it was noted that textbooks were released from the County Director of Education to the Deputy Principal using the receiving book. The book to student ratio was one to two (1:2) Physical verification of the books in the store revealed that one hundred and sixty-two (162)textbooks issued from the store at the beginning of the year were not returned at the end of the year. Further, one hundred and ninety-eight (198) textbooks were in excess of the number of students hence not in use while one hundred and sixteen (116) textbooks related to subjects not offered by the school.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the Board of Management held only one (1) meeting contrary to Section 6(1) of the Basic Education Act, 2013 which states that a Board of Management shall meet at least once every four months. Further, the minutes of the meeting provided were not signed by the chairman of the Board of Management. In addition, there were no attendance registers signed by the members to confirm that they indeed attended the meeting.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "26226540"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.26,226,540 in respect of fixed assets which includes land with a nil balance. However, land ownership documents were not provided for audit.",
+      "page": 24,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "1011120300008",
+      "page": 44
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "1011120300001",
+      "page": 44
+    },
+    {
+      "bank": "Consolidated Bank",
+      "account_raw": "1103263366",
+      "page": 44
+    }
+  ]
+}

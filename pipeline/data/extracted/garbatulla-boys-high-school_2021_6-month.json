@@ -1,0 +1,130 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The payments include expenditure of Kshs.632,130 in relation to food supplies, stationery and other services which lacked supporting documents such as local purchase order, electronic tax receipts and reports from Inspection and Acceptance Committee.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "650793"
+      ],
+      "quote": "In the circumstances, the validity of tuition and operations payments totalling Kshs.650,793 could not be confirmed.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3851522"
+      ],
+      "quote": "The statement of receipts and payments reflects school fund income -parent contributions of Kshs.3,851,522. However, the amount was not supported with schedule of each class of incomes generated during the period.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "24140669",
+        "452030"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.24,140,669 as disclosed in Note 13 to the financial statements. However, the balance includes recoveries of Kshs.452,030 which was not provided for audit.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "3861610"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.3,861,610 as disclosed in Note 14 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payables balance were not provided for audit.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "446221",
+        "353500",
+        "202000"
+      ],
+      "quote": "During the period under review, the school received operations capitation grants of Kshs.446,221 out of which an amount of Kshs.353,500 was to be transferred to the infrastructure account. However, only Kshs.202,000 was transferred contrary to the Ministry of Education Circular Ref. No: MOE.HQS/3/13/3 dated 16 June,2021 which required infrastructure grants as well as maintenance and improvement funds be transferred to the school infrastructure account fifteen days upon receipt of the funds in the operations account.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "15000"
+      ],
+      "quote": "Included in the amount is Kshs.15,000 transferred to Kenya Secondary Schools Heads Association (KSSHA). However, KESSHA is a welfare organization that draws its membership from school principals only. The organization is not defined in Government Funding System and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Physical inspection of the school library, revealed that various text books of undisclosed value delivered to the school from year 2018/2019 had not been issued to student as at 30 June, 2024. Further the storage space was poorly maintained exposing the books to damage from leaking roof. In addition, the list of undistributed books and the stock taking report (text books) as at 30 June,2021 was not provided for audit.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the board of Management held only one (1) meeting contrary to Section 6(1) of the Basic Education Act, 2013 which states that a Board of Management shall meet at least once every four months. Further, examination of individual personal files of the members of the Board of Management revealed that details such as academic qualifications, appointment letters and curriculum Vitae (CVs) were missing in their files.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "119800000",
+        "20000000",
+        "16500000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.119,800,000 in respect of fixed assets which includes land with a balance of Kshs.20,000,000 and motor vehicles with a balance of Kshs.16,500,000. However, land ownership documents and motor vehicle log books were not provided for audit.",
+      "page": 18,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103253522",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "r010120300036",
+      "page": 7
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "1010120300006",
+      "page": 7
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "12122796225",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "11032554715",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1212795318",
+      "page": 8
+    },
+    {
+      "bank": "Barclays",
+      "account_raw": "2032402952",
+      "page": 8
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "findings": [
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "2690399",
+        "3651899",
+        "961450"
+      ],
+      "quote": "on grants for operations and infrastructure amounts of Kshs.2,690,399 and Kshs.961,500 as disclosed in Note 2 and Note 3 to the financial statements. Review of the National Education Management lnformation System (NEMIS) capitation disbursements made to the School reflects capitation grants for operations and infrastructure amounts of Kshs.3,651,899 and Kshs.784,250, resulting in unexplained variances of Kshs.961 ,450 and Kshs.177,250 respectively. ln the circumstances, the accuracy of capitation grants for operations and infrastructure amounting to Kshs.2,690,399 and Kshs.961,500 respectively could not be confirmed.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "moe_vs_school_variance",
+      "amounts_kes": [
+        "961500",
+        "784250",
+        "177250"
+      ],
+      "quote": "on grants for operations and\ninfrastructure amounts of Kshs.2,690,399 and Kshs.961,500 as disclosed in Note 2\nand Note 3 to the financial statements. Review of the National Education Management\nlnformation System (NEMIS) capitation disbursements made to the School reflects\ncapitation grants for operations and infrastructure amounts of Kshs.3,651,899 and\nKshs.784,250, resulting in unexplained variances of Kshs.961 ,450 and Kshs.177,250\nrespectively.\nln the circumstances, the accuracy of capitation grants for operations and\ninfrastructure amounting to Kshs.2,690,399 and Kshs.961,500 respectively could not",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "131046"
+      ],
+      "quote": "The bank balance includes Kshs.131 ,046 held in a tuition account that was not supported by a cash book, certificate of bank balance and bank reconciliation statements.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "301"
+      ],
+      "quote": "Further, the cash in hand balance of Kshs.301 was not supported by a board of survey report.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11608270",
+        "11459772",
+        "148498"
+      ],
+      "quote": "The statement of receipts and payments reflects total receipts and payments of Kshs.11,608,270 and Kshs.9,711,434. However, the statement of budgeted versus actualamounts reflects actual receipts of Kshs.11,459,772 and actualexpenditure of Kshs.9,046,840 resulting in unexplained variances of Kshs.148,498 and Kshs.664,594 respectively.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "9711434",
+        "9046840",
+        "664594"
+      ],
+      "quote": "The statement of receipts and payments reflects total receipts and payments of Kshs.11,608,270 and Kshs.9,711,434. However, the statement of budgeted versus actualamounts reflects actual receipts of Kshs.11,459,772 and actualexpenditure of Kshs.9,046,840 resulting in unexplained variances of Kshs.148,498 and Kshs.664,594 respectively.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "203240"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.203,240 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "116869"
+      ],
+      "quote": "Comparison of data from National Education Management Information System (NEMIS) with records from the County Director of Education revealed that during the financial year 202412025, NEMIS reflected nine hundred and fifty-four (954) students while records from the School had nine hundred and eighteen (918) students, resulting in an overfunding of the School by an amount of Kshs.116,869.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School lmprovement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "286500"
+      ],
+      "quote": "Included in this amount, is Kshs.286,500 that was transferred on 13 September, 2024 or sixteen (16) days after receipt. This was contrary to the Ministry of Education Circular Ref. No: MOE HQS 311313, of 2021which directed that infrastructure grants as well as maintenance and improvement funds should be transferred to the school infrastructure account fifteen (15) days upon receipt of the funds in the operations account.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Examination of the records revealed that the School charged an amount of Kshs.6,000 per student to cater for lunch for the day scholars. However, the fee structure approved by the Board of Management did not conform to the fees structure issued by the Cabinet Secretary contrary to Government Circular No. MOE.HQS/3/13/3 dated 16 June, 2021 on guidelines on implementation of Free Day and Secondary Education programme which stipulates that a parent will only pay for school uniforms, boarding related costs as reflected in the boarding fee structure and lunch for the day scholars.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, during the year, Management did not prepare an Annual Procurement Plan as part of the annual budget preparation process. This was contrary to Regulation 40 of the Public Procurement and Asset Disposal Regulations, 2020 which states that 'a procuring entity prepare a Procurement Plan for each financial year as part of the annual budget preparation process'.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of cash-flows was not referenced to explanatory notes for some items. Further, the header for the cashflow statement reflected 202312024 instead of 202412025.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of budgeted versus actual amounts, commentary on significant over/under budget utilization was not included.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of payments for goods and services revealed that there was no deduction of the public procurement capacity buildlng levy of 0.03% on the contracts, contrary to the Levy Order 2023 issued by the Public Procurement Regulatory Authority.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The School did not have an established procurement function managed by qualified procurement professional as required under Section a7(2) of the Public Procurement and Asset Disposal Act, 2015 and Regulation 33 of the Public Procurement and Asset Disposal Regulations, 2020.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, Review of the procurement records revealed that Management did not reserve any procurement to the disadvantaged groups of youth, women and persons with disability.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "118000"
+      ],
+      "quote": "The expenditure includes an amount of Kshs.'1 18,000 paid to Board members as sitting allowances at the rate of Kshs.2,000 for every Board member. However, no evidence of approval from the Cabinet Secretary was provided to justify the basis of the rate applied, which is contrary to the provisions of Section 12 of the Fourth Schedule of the Basic Education Act,2013 that require rate of Board allowance to be approved by the Cabinet Secretary.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of Board of Management revealed that there were no sittings for the year for the Audit Committee as reflected in page (iv) of the annual report and financial statements on summary of Board committee sittings during the year.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Further, sponsors of the School had only two (2) slots instead of three (3) as per Section 56 of the Basic Education Act,2013.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4549556"
+      ],
+      "quote": "Included in the balance is accounts receivables balance of Kshs.4,549,556 which had been outstanding for more than two (2) years. However, there was no policy on the impairment of long outstanding fees arrears casting doubt on full recoverability of the accounts receivables balance.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, land ownership documents were not provided for audit. Further, Management did not prepare an updated fixed asset register and the assets were not tagged.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the financial year under review, Management did not establish or implement a Risk Management Policy to identify, assess, and mitigate potential risks.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "In addition, the School had not put in place a Finance Policy indicating lack of standard operating procedures to guide key processes of the School.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Further, there was no Human Resource Policy in place to guide on staff training and continuous development, skills retention and monitoring.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the School financial operations revealed weaknesses in internal control system including lack of segregation of responsibilities in the accounting department as same officer was involved in verification and approval of payments and also the cashier.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Further, the School did not have an lT Strategic Committee, lT Strategic Plan and Policy, lT Steering Committee, lT Training Policy and Programme and approved user management standards and procedures to manage upgrades and system change.",
+      "page": 25,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1179841433",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1179841360",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1171376383",
+      "page": 10
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1260832260",
+      "page": 10
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410284750476",
+      "page": 10
+    }
+  ]
+}

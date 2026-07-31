@@ -1,0 +1,130 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "733970",
+        "341031",
+        "392939"
+      ],
+      "quote": "The statement of assets and liabilities reflects accumulated surplus of Kshs.1,342,545 which includes surplus for the year of Kshs.733,970. However, the statement of receipts and payments reflects surplus for the year of Kshs.341,031 resulting in unexplained difference of Kshs. 392,939.",
+      "page": 15,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1493000"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.1,493,000 as disclosed in Note 11 to the financial statements. However, the supporting schedules, detailed aging analysis and issued invoices were not provided for audit review.",
+      "page": 15,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1493000",
+        "228000"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects account's receivables balance of Kshs.1,493,000 in respect of fees arrears as disclosed in Note 11to the financial statements. However, included in the balance are arrears amounting to Kshs.228,000 which had been outstanding for more than one year.",
+      "page": 15,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "80000"
+      ],
+      "quote": "Included in the amount is Kshs.80,000 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, no funds had been transferred to the infrastructure account as at 30 June, 2023.",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "272000"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.272,000 transferred to Kenya Secondary School Heads Association (KESSHA).",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "770000"
+      ],
+      "quote": "The statement of receipts and payments reflects school fund income-parents contribution of Kshs.770,000 as disclosed in Note 4 to the financial statements. Review of documents revealed that Management increased school fees per student by an amount of Kshs.15,000 contrary to Regulation 44 of the Basic Education Regulations, 2015",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement Plan, contrary to Section 2.2 of lhe Ministry of Education Operation Manual for Utilization of learner capitation grant and other school funds",
+      "page": 17,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1767309",
+        "2108340"
+      ],
+      "quote": "The statement of receipts and payments reflects an amount of Kshs.1,767,309 and Kshs.2,108,340 in respect of total receipts and payments respectively. However, during the year, Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "488928"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with records from the County Director of Education revealed that during the financial year 202212023, NEMIS reflected seventy-nine (79) students while records from the County Director of Education had one hundred and one (101) students, resulting to unregistered twenty-two (22) students. ... The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.488,928.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "274000",
+        "84000"
+      ],
+      "quote": "The statement of financial assets and financial liabilities and as disclosed in Note 12 to the financial statements reflects payables balance of Kshs.274,000. However, included in the balance are trade payables of Kshs.84,000 which had been outstanding for more than one (1) year.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "5000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.13,700,000 in respect of fixed assets which includes land with a balance of Kshs.5,000,000. However, land ownership documents were not provided for audit.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School Board of Management constituted an Audit Committee to assess the effectiveness of the School through an internal performance appraisal commenting on its effectiveness in the annual report to The National Treasury. However, the Audit Committee met only once during the year under review. Further, the appointment letters and curriculum vitaes (CV) of the members of the Board were not provided for audit.",
+      "page": 19,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1270862510",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862618",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862790",
+      "page": 8
+    }
+  ]
+}

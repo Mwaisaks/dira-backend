@@ -1,0 +1,106 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2413446",
+        "1609148",
+        "804298"
+      ],
+      "quote": "Review of financial statements submitted for audit revealed variances between the balances reflected in the statement of receipts and payments and balances in the cashflow statement as detailed below; ... School Fund Income-Parents Contribution ... Balance as per the Statement of Receipts and Payments (Kshs) 2,413,446 ... Balance as per the Statement of Cash Flows (Kshs) 1,609,148 ... Variance (Kshs) 804,298",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1214688",
+        "1479018",
+        "264330"
+      ],
+      "quote": "Review of financial statements submitted for audit revealed variances between the balances reflected in the statement of receipts and payments and balances in the cashflow statement as detailed below; ... Boarding and School Fund Payments ... Balance as per the Statement of Receipts and Payments (Kshs) 1,214,688 ... Balance as per the Statement of Cash Flows (Kshs) 1,479,018 ... Variance (Kshs) 264,330",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4306304",
+        "2551416"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.4,306,304 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are receivables amounting to Kshs.2,551,416 which had been outstanding for more than two (2) years. In the circumstances, the recoverability of the receivables balance of Kshs.4,306,304 could not be confirmed.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements for the six months period ended 30 June, 2021 were submitted for audit on 22 May,2024 instead of statutory deadline of 30 September, 2021 contrary to the Ministry of Education Circular Ref:MOE/DSAS/FIN/17l1117 daled 19 August, 2021 which stated the school's financial statements should be ready by 30 September,2021 in compliance with Section 81 of the Public Finance ManagemenlAcl,2012 on preparation of financial statements.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "20000"
+      ],
+      "quote": "The statement of receipts and payments reflects payment for operations of Kshs.598,200 as disclosed in Note 6 to the financial statements. lncluded in the expenditure is an amount of Kshs.20,000 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools. ln the circumstances, value for money transferred to KESSHA amounting to Kshs.20,000 could not be confirmed.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School did not have an approved School lmprovement plan, contrary to Section 2.2 of lhe Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds, which requires schools to identify in every three-year school improvement planning cycle, one priority area in each of the four key areas which include curriculum implementation, foundational literacy and numeracy outcomes, an enabling environment for learning and parental involvement and community engagement for implementation.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "800784"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS)with records from the County Director of Education revealed that during the six months period ending 30 June, 2021, NEMIS reflected one hundred and forty-eight (148) students while records from the County Director of Education reflected one hundred and eighty-four (184) students, resulting to unregistered thirty-six (36) students. Management indicated that the students were not registered as a result of lack of birth certificates and cases of over aged students. The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.800,784.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of internal control system in place revealed that the school lacked crucial institutional policies, manuals and documents on key functional areas including Human Resource Policy and Procedures Manual, up to date approved organizational chart, Disaster Recovery Plan or Business Continuity Plan and Assets Management Policy. Further, the school did not have an approved lT Policy for governance and management of its ICT resources and there was no ICT Steering Committee in place to assist in the development of ICT Policy framework. ln the circumstances, the adequacy and effectiveness of the internal control and risk management framework could not be confirmed.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.38,007,000 in respect of fixed assets which includes land with a balance of Kshs.8,000,000. However, land ownership documents were not provided for audit. ln the circumstances, the accuracy, completeness and ownership of land balance of Kshs.8,000,000 could not be confirmed.",
+      "page": 20,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410261545569",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886476",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410260886516",
+      "page": 8
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410266863845",
+      "page": 8
+    }
+  ]
+}

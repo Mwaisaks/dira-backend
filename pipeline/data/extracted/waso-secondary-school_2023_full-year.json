@@ -1,0 +1,174 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "14089947",
+        "9080447",
+        "5009500"
+      ],
+      "quote": "Review of the financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... School Fund Income-Parents Contribution ... Amount as per the statement of receipts and payments (Kshs) 14,089,947 ... Amount as per the statement of cashflows (Kshs) 9,080,447 ... Variance (Kshs) 5,009,500",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1726260",
+        "1513084",
+        "213176"
+      ],
+      "quote": "Review of the financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Payment for Tuition ... Amount as per the statement of receipts and payments (Kshs) 1,726,260 ... Amount as per the statement of cashflows (Kshs) 1,513,084 ... Variance (Kshs) 213,176",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4501374",
+        "4592174",
+        "90800"
+      ],
+      "quote": "Review of the financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Payment for Operation ... Amount as per the statement of receipts and payments (Kshs) 4,501,374 ... Amount as per the statement of cashflows (Kshs) 4,592,174 ... Variance (Kshs) 90,800",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11219046",
+        "10449965",
+        "769081"
+      ],
+      "quote": "Review of the financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Boarding and School Fund Payments ... Amount as per the statement of receipts and payments (Kshs) 11,219,046 ... Amount as per the statement of cashflows (Kshs) 10,449,965 ... Variance (Kshs) 769,081",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1243936"
+      ],
+      "quote": "the statement of financial assets and financial liabilities reflects cash and cash equivalents balance of Kshs.1,243,936 as disclosed in Notes 10 and 11 to the financial statements. Review of cash and bank records revealed that the balances were not supported by ledger, cashbooks and cash survey reports. Further, bank reconciliation statements presented for audit had hand alterations which were not acknowledged and approved.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "20451360",
+        "14903712"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects account's receivables balance of Kshs.20,451,360 in respect of fees arrears as disclosed in Note 13to the financial statements. However, included in the balance are receivables amounting to Kshs.14,903,712 which had been outstanding for more than one year.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2738362",
+        "618125"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.2,738,362 as disclosed in Note 14 to the financial statements. Included in the payables is prepaid fees amounting to Kshs.618,125 which could not be confirmed as the supporting documents were not provided for audit.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "399000"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding and school fund payments of Kshs.11,219,046 as disclosed in Note 9 to the financial statements. Included in the expenditure is an amount of Kshs.399,000 transferred to Kenya Secondary Schools Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Examination of records revealed that the Institute distributed one thousand eight hundred and forty-four (1,844) books to the School while only one thousand five hundred and forty-four (1,544) books were issued to the students, resulting to an unexplained excess text books of three hundred (300) books in the School store.",
+      "page": 24,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "537",
+        "579",
+        "42",
+        "933408"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with records from the County Director of Education revealed that during the financial year 2022-2023, NEMIS reflected five hundred and thirty-seven (537) students while records from the County Director of Education had five hundred and seventy-nine (579) students, resulting to unregistered forty-two (42) students. ... The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.933,408.",
+      "page": 25,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Review of the fixed assets register revealed that the school owns assets valued at Kshs.32,408,429. However, the register was incomplete as it lacked important details such as date of acquisition.",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.32,408,429 in respect of fixed assets which includes land whose ownership documents were not provided for audit. In addition, the value of land was not disclosed in the financial statements",
+      "page": 26,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School had constituted an audit committee and an internal audit unit as required by Regulation 166(1) and (2) of the Public Finance Management (National Government),2015 ... However, no meeting was held during the year to deliberate on the audit reports by the internal audit.",
+      "page": 26,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410295286724",
+      "page": 9
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410278975015",
+      "page": 9
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410263297991",
+      "page": 9
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000045",
+      "page": 9
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000046",
+      "page": 10
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000189",
+      "page": 10
+    },
+    {
+      "bank": "Family bank",
+      "account_raw": "070000013955",
+      "page": 10
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11444385",
+        "7693735",
+        "3750650"
+      ],
+      "quote": "Balance as per the statement of receipts and payments (Kshs) 11,444,385 Balance as per the statement of cashflows (Kshs) 7,693,735 Variance (Kshs) 3,750,650",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1775054",
+        "1774460",
+        "594"
+      ],
+      "quote": "Balance as per the statement of receipts and payments (Kshs) 1,775,054 Balance as per the statement of cashflows (Kshs) 1,774,460 Variance (Kshs) 594",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "8558009",
+        "6781847",
+        "1776162"
+      ],
+      "quote": "Balance as per the statement of receipts and payments (Kshs) 8,558,009 Balance as per the statement of cashflows (Kshs) 6,781,847 Variance (Kshs) 1,776,162",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "10889497",
+        "11078117",
+        "188620"
+      ],
+      "quote": "Balance as per the statement of receipts and payments (Kshs) 10,889,497 Balance as per the statement of cashflows (Kshs) 11,078,117 Variance (Kshs) 188,620",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "332255"
+      ],
+      "quote": "the statement of financial assets and financial liabilities reflects cash and cash equivalents of Kshs.332,255 as disclosed in Notes 8 and g to the financial statements. Review of cash and bank records revealed that the balances were not supported by ledger, cashbooks and cash survey reports. Further, and as reported previously, bank reconciliation statements presented for audit had alterations which were not acknowledged and approved.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1770178",
+        "643871"
+      ],
+      "quote": "es, the accuracy, completeness and existence of bank and cash balance of Kshs.332,255 could not be confirmed. 3. Unsupported Accounts Payable Balance The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.l ,770,178 as disclosed in Note 12 to the financial statements. lncluded in the payables is prepaid fees amounting to Kshs.643,871which could not be confirmed as the supporting schedules were not provided for audit. ln the circumstances, the accuracy and completeness of the payables balance of Kshs.1 ,770,178 could not be confirmed. 4. Long Outstanding Accounts Receivable Balance",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "15447612",
+        "10795545"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.15,447,612 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are fees arrears amounting to Kshs.10,795,545 which had been outstanding for more than one (1)years.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "376000"
+      ],
+      "quote": "lncluded in the expenditure is an amount of Kshs.376,000 transferred to Kenya Secondary Schools Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1825500",
+        "1322000",
+        "503500"
+      ],
+      "quote": "lncluded in the amount is Kshs.1,825,500 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, only Kshs.1 ,322,000 was transferred to infrastructure account, leaving a balance of Kshs.503,500 as at 30 June, 2022.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "1822368"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with records from the County Director of Education revealed that during the financial year, NEMIS reflected four hundred and eighty-nine (489) students while records from the County Director of Education had five hundred and seventy-one (571) students, resulting to unregistered eightytwo (82) students. Management indicated that the students were not registered as a result of lack of birth certificates and cases of over aged students. The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.1 ,822,368.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Review of the fixed assets register revealed that the school owns assets valued at Kshs.32,408,429. However, the register was incomplete as it lacked important details such as date of acquisition. ln addition, the assets were not tagged for ease of identification.",
+      "page": 23,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.32,408,429 in respect of fixed assets which includes land whose ownership documents were not provided for audit.",
+      "page": 23,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410295286724",
+      "page": 6
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410278975015",
+      "page": 6
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410263297991",
+      "page": 6
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000045",
+      "page": 6
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000046",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000189",
+      "page": 7
+    }
+  ]
+}

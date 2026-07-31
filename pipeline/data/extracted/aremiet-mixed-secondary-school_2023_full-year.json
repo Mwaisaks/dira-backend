@@ -1,0 +1,174 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "117890"
+      ],
+      "quote": "The statement of assets and liabilities reflects cash and cash equivalents balance of Kshs.117,890, comprising of bank and cash balances of Kshs.53,553 and Kshs.64,337 as disclosed in Note 10 and Note 11 to the financial statements, respectively. However, bank reconciliation statements for the four bank accounts held and maintained by the School were not provided for audit review. Further, the School did not prepare board of survey report to support the reported balances.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1213950"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 13 to the financial statements reflects a balance of Kshs.1,213,950, representing fees arrears. However, supporting schedules, issued invoices and listing of the students with outstanding fees indicating how much each owes were not provided for audit review.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1085950"
+      ],
+      "quote": "Further, included in the balance is fees arrears amounting to Kshs.1,085,950 which had been outstanding for more than one (1) year. Management did not provide ageing analysis of the receivables, a policy on impairment of long outstanding fees arrears to support assessment of recoverability and explanation on how Management intends to recover the amount.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "414800"
+      ],
+      "quote": "The statement of receipts and payments and as disclosed in Note 4 to the financial statements reflects schoolfund income - parents' contribution receipts of Kshs.414,800. However, Management did not provide the revenue ledger and schedules to support the balance.",
+      "page": 18,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "316066"
+      ],
+      "quote": "The statement of receipts and payments and as disclosed in Note 9 to the financial statements reflects boarding and school fund payments balance of Kshs.316,066. However, examination of payment records revealed that Management made payments without proper support documents such as purchase requisitions, local purchase orders, supplier invoices and delivery notes.",
+      "page": 19,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "282415"
+      ],
+      "quote": "The statement of assets and liabilities and as disclosed in Note 14 to the financial statements reflects accounts payables balance of Kshs.282,415, in respect of trade creditors and prepaid school fees. Included in the accounts payables is an amount of Kshs.136,532 which had been outstanding for more than one (1) year and risk of loss of public funds through litigations, interests and penalties.",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "238988",
+        "155342"
+      ],
+      "quote": "in Note 1 and Note 2 to the\nfinancial statements reflects capitation grants for tuition and capitation grants for\noperations, totalling Kshs.238,988. Comparison of data from National Education\nManagement and lnformation System (NEMIS)with the School records NEMIS reflected\nenrolment of twenty (20) students while records from the School had thirty{hree (33)\nstudents, resulting to an underfunding of the school by an amount of Kshs.155,342 This\nwas contrary to Ministry of Education vide Circular MOE.HQS/3l10l18l (46) dated\n7 February, 2022 and Circular MOE.HQS/3/13/3 dated 16 June, 2021 issued guidelines",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement Plan, contrary to Section 2.2 of the Ministry of Education Operation Manual 2019 for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 20,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "However, during the year, Management did not prepare an annual procurement plan as part of the annual budget preparation process.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "414800",
+        "141500",
+        "273300"
+      ],
+      "quote": "The statement of recerpts and payments and as disclosed in Note 4 to the financial statements reflects schoolfund income - parents' contribution receipts of Kshs.414,800. Review of the school fund bank account revealed that only Kshs.141,500 was banked during the year under audit resulting in an unexplained shortfall of Kshs.273,300",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "177585",
+        "66000"
+      ],
+      "quote": "The statement of receipts and payments and as disclosed in Note 2 to the financial statements reflects grants for operations balance of Kshs.177,585 from the Ministry of Education credited in the operations bank account. Included in the amount is Kshs.66,000 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, no grants were transferred to the infrastructure account.",
+      "page": 21,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements presented for audit did not include all information provided in the format prescribed and published by the Public Sector Accounting Standards Board (PSASB) as the statement of assets and liabilities was not signed by the Chairman of the board, the principal and the bursar/finance officer.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of Board of Management records revealed no evidence to confirm that the Board convened meetings during the year under review, despite disclosures in the financial statements.",
+      "page": 22,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The schooldid not have a risk management policy, contraryto Regulation 165(1)of the Public Finance Management (National Government) Regulations, 2015",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The audit noted that the School relied on manual systems for processing and records keeping in recording of school fund income and payments and is thus exposed to risks associated with manual records keeping",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "8825000"
+      ],
+      "quote": "Annex 2 to the financial statements on summary of the fixed assets register reflects total assets amount of Kshs.8,825,000, which include School land cost of Kshs.1,400,000. However, the ownership documents were not provided for audit and the register lacked information on the asset's purchase date, coding and serial numbers.",
+      "page": 23,
+      "confidence": 0.95
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School had not constituted an internal audit unit as required by Regulation 166(1) and (2) of the Public Finance Management (National Government) Regulations, 2015",
+      "page": 23,
+      "confidence": 0.95
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "K.C.B",
+      "account_raw": "1234735229",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1226156614",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "122289180",
+      "page": 8
+    },
+    {
+      "bank": "K.C.B",
+      "account_raw": "1260150674",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY",
+      "account_raw": "041 028127 1 20",
+      "page": 8
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "938564",
+        "793600",
+        "144964"
+      ],
+      "quote": "The statement of receipts and payments reflects payments for tuition of Kshs.943,484 as disclosed in Note 6 to the financial statements. Included in the amount is Kshs.938,564 in respect of teaching/learning materials. However, review of supporting documents revealed expenditure of Kshs.793,600 resulting in unreconciled variance of Kshs.'144,964.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "11423570",
+        "7576372",
+        "3847198"
+      ],
+      "quote": "Review of the statement of cashflows revealed variances between amounts reflected in the statement of receipts and payments and amounts in the statement of cashflow as detailed below. Balance as per Statement of Receipts and Payments (Kshs) School Funds Income- Parents Contributions: 11,423,570; Balance as per Statement of Cash flows (Kshs): 7,576,372; Variances (Kshs): 3,847,198",
+      "page": 16,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "943484",
+        "798520",
+        "144964"
+      ],
+      "quote": "Review of the statement of cashflows revealed variances between amounts reflected in the statement of receipts and payments and amounts in the statement of cashflow as detailed below. Balance as per Statement of Receipts and Payments (Kshs) Payment for Tuition: 943,484; Balance as per Statement of Cash flows (Kshs): 798,520; Variances (Kshs): 144,964",
+      "page": 16,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "9858913",
+        "8281099",
+        "1577814"
+      ],
+      "quote": "Review of the statement of cashflows revealed variances between amounts reflected in the statement of receipts and payments and amounts in the statement of cashflow as detailed below. Balance as per Statement of Receipts and Payments (Kshs) Boarding and School Fund Payment: 9,858,913; Balance as per Statement of Cash flows (Kshs): 8,281,099; Variances (Kshs): 1,577,814",
+      "page": 16,
+      "confidence": 0.8
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2571953",
+        "2584353",
+        "12400"
+      ],
+      "quote": "Review of the statement of cashflows revealed variances between amounts reflected in the statement of receipts and payments and amounts in the statement of cashflow as detailed below. Balance as per Statement of Receipts and Payments (Kshs) Payment for Operations: 2,571,953; Balance as per Statement of Cash flows (Kshs): 2,584,353; Variances (Kshs): 12,400",
+      "page": 16,
+      "confidence": 0.8
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "34602428",
+        "30586854"
+      ],
+      "quote": "The statement of assets and liabilities reflects accounts receivable balance of Kshs.34,602,428 in respect of fees arrears as disclosed in Note 13 to the financial statements. However, included in the balance are receivables amounting to Kshs.3O,586,854 which had been outstanding for more than one year.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "9858913",
+        "649745"
+      ],
+      "quote": "The statement of receipts and payments reflects boarding and school fund payments amount of Kshs.9,858,913 as disclosed in Note 9 to the financial statements. However, examination of payment vouchers amounting to Kshs.649,745 revealed that Management made payments without proper support documents such as requisitions, local purchase orders, delivery notes, inspection and acceptance reports, goods received notes and certificate of payments.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "11106438",
+        "4917548"
+      ],
+      "quote": "The statement of assets and liabilities reflect accounts payable balance of Kshs.11,106,438 as disclosed in Note 14 to the financial statements. However, the balance includes an amount of Kshs.4,917,548 in respect of outstanding staff dues that had been outstanding for more than three (3) years.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "192980000",
+        "100000000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed asset register balance of Kshs.192,980,000 in respect of fixed assets which includes land with a balance of Kshs.100,000,000. However, land ownership documents were not provided for audit.",
+      "page": 19,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "EQUITY BANK LIMITED ISIOLO",
+      "account_raw": "041029r 48596",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY BANK LIMITED ISIOLO",
+      "account_raw": "041029t811087",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED BANK LIMITED ISIOLO",
+      "account_raw": "l0l r 1200000276",
+      "page": 8
+    },
+    {
+      "bank": "CONSOLIDATED BANK LIMITED ISIOLO",
+      "account_raw": "l0l t203000194",
+      "page": 8
+    }
+  ]
+}

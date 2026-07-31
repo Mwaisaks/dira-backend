@@ -1,0 +1,115 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2259",
+        "0",
+        "2259"
+      ],
+      "quote": "comply with the Public Finance Management Act, 2012 and the Basic Education Act,\n2013.\nBasis for Qualified Opinion\n1. lnaccuracies in the FinancialStatements\nThe statement of receipts and payments reflects payments for infrastructure of\nKshs.2,259 while the statement of cash flows reflects a nil balance resulting in\nunreconciled variance of Kshs.2,259. Further, the statement of cash flows reflects total\npayments of Kshs.8,825,409. However, recasting of the payments amounts to\nKshs.8,908,663 resultin",
+      "page": 13,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "8825409",
+        "8908663",
+        "83254"
+      ],
+      "quote": "Further, the statement of cash flows reflects total payments of Kshs.8,825,409. However, recasting of the payments amounts to Kshs.8,908,663 resulting in unexplained and unreconciled variance of Kshs.83,254.",
+      "page": 13,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "2551612",
+        "3784",
+        "2555396"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects bank and cash balances of Kshs.2,551,612 and Kshs.3,784 both totalling to Kshs.2,555,396 as disclosed in Notes 10 and 11 to the financial statements. However, the balances were not supported with certificate of bank balances, bank reconciliation statements and board of survey report.",
+      "page": 13,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4632792"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.4,632,792 as disclosed in Note 14 to the financial statements. However, the aging analysis and detailed ledger in support of accounts payable balance were not provided for audit.",
+      "page": 13,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "21932830"
+      ],
+      "quote": "The balance includes arrears totalling to Kshs.21,932,830 that had been outstanding for more than one (1) year. However, there was no policy on impairment of long outstanding fees arrears casting doubt on the fair statement of the accounts receivables balance.",
+      "page": 13,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Review of the school procurement records revealed that during the year under review, the school did not have a procurement plan.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the school did not have a school development plan as required by Section 2.2. of the Operation manual for utilization for Learner Capitation Grant and Other Schools Funds",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Physical inspection of the school library, revealed that various text books of undisclosed value delivered to the school from year 2018/2019 had not been issued to students as at 30 June 2024. Further the storage space was poorly maintained exposing the books to damage from leaking roof. In addition, the list of undistributed books and the stock taking report for text books for the year under review were not provided for audit.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the Board of Management held only one (1) meeting contrary to Section 6(1) of the Basic Education Act, 2013 which states that a Board of Management shall meet at least once every four months. Further, examination of individual personal files of the members of the Board of Management revealed that details such as academic qualifications, appointment letters and Curriculum vitae (CVs) were missing in their files.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "20000000",
+        "16500000"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.119,800,000 in respect of fixed assets which includes land with a balance of Kshs.20,000,000 and motor vehicles with a balance of Kshs.16,500,000. However, land ownership documents and motor vehicle log books were not provided for audit.",
+      "page": 16,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1103254715",
+      "page": 6
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1103253522",
+      "page": 6
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1212796225",
+      "page": 6
+    },
+    {
+      "bank": "CONSOLIDATED",
+      "account_raw": "10101203000006",
+      "page": 7
+    }
+  ]
+}

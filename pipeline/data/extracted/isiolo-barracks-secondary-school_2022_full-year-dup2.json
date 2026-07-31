@@ -1,0 +1,192 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2015084",
+        "5201832",
+        "3186748"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 2,015,084 Balance as Per the Statement of Cash Flows (Kshs) 5,201,832 Variance (Kshs) 3,186,748",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "15731215",
+        "14436620",
+        "1294595"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 15,731,215 Balance as Per the Statement of Cash Flows (Kshs) 14,436,620 Variance (Kshs) 1,294,595",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "1241980",
+        "1662430",
+        "420450"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 1,241,980 Balance as Per the Statement of Cash Flows (Kshs) 1,662,430 Variance (Kshs) 420,450",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4655975",
+        "5374157",
+        "718182"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 4,655,975 Balance as Per the Statement of Cash Flows (Kshs) 5,374,157 Variance (Kshs) 718,182",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "7405083",
+        "7477349",
+        "72266"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 7,405,083 Balance as Per the Statement of Cash Flows (Kshs) 7,477,349 Variance (Kshs) 72,266",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "13216876",
+        "11916135",
+        "1300741"
+      ],
+      "quote": "Comparison of balances between the statement of receipts and payments and cash flow statement revealed the following variances, Balance as Per Statement of Receipts and Payments (Kshs) 13,216,876 Balance as Per the Statement of Cash Flows (Kshs) 11,916,135 Variance (Kshs) 1,300,741",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "8812337",
+        "8802271",
+        "10066"
+      ],
+      "quote": "The statement of receipts and payments reflects capitation grants for operations of Kshs.8,812,337 as disclosed in Note 2 to the financial statements. Review of the NEMIS capitation disbursements made to the School revealed an amount of Kshs.8,802,271 resulting to an unexplained variance of Kshs.10,066.",
+      "page": 19,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "4575209"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects total cash and cash equivalents balance of Kshs.4,575,209 as disclosed in Notes 8 and 9 to the financial statements. However, the balances were not supported with bank reconciliation statements and board of survey report.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "9333282"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.9,333,282 as disclosed in Note 11 to the financial statements. The amount relates to arrears of school fees for earlier years but were not supported by detailed analysis of students in arrears.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2878639",
+        "2704792",
+        "73847"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.2,878,639 as disclosed in Note 12 to the financial statements. However, supporting documents reflect an amount of Kshs.2,704,792 resulting in unreconciled variance of Kshs.173,847.",
+      "page": 20,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "90000"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.90,000 transferred to Kenya Secondary School Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3343500",
+        "3319500",
+        "24000"
+      ],
+      "quote": "Included in the amount is Kshs.3,343,500 in respect of infrastructure grants which were to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, only Kshs.3,319,500 was transferred to infrastructure account, leaving a balance of Kshs.24,000 as at 30 June, 2022.",
+      "page": 21,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "3289152"
+      ],
+      "quote": "Comparison of data from National Education Management and information System (NEMIS) with records from the County Director of Education revealed that during the financial year 2021/2022, NEMIS reflected six hundred and thirty-two (632) students while records from the school management had seven hundred and eighty (780) students, resulting to unregistered one hundred and forty-eight (148) students. Management indicated that the students were not registered as a result of lack of birth certificates and cases of over aged students. The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.3,289,152.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 27 November, 2023 instead of the statutory deadline of 30 September,2022.",
+      "page": 22,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the audit, it was noted that the school maintained a fixed asset register. However, the register was incomplete as it did not provide details such as date of asset acquisition, location and unique identification as required making it difficult to keep track of the assets acquired, location of the asset and disposal.",
+      "page": 23,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB BANK",
+      "account_raw": "1127189522",
+      "page": 8
+    },
+    {
+      "bank": "KCB BANK",
+      "account_raw": "1226100678",
+      "page": 8
+    },
+    {
+      "bank": "ABSA BANK",
+      "account_raw": "0421031126",
+      "page": 8
+    },
+    {
+      "bank": "ABSA BANK",
+      "account_raw": "2022258764",
+      "page": 8
+    },
+    {
+      "bank": "CO-OPERATIVE BANK",
+      "account_raw": "011394382299500",
+      "page": 8
+    },
+    {
+      "bank": "EQUITY BANK",
+      "account_raw": "0410266652355",
+      "page": 8
+    }
+  ]
+}

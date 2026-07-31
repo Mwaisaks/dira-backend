@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The statement of budgeted versus actual amounts reflects total final budgeted income of Kshs.43,863 and total actual income of Kshs.43,863. Similarly, the statement reflects total final budgeted expenditure of Kshs.240 and total actual expenditure of Kshs.240, an indication that the statement did not incorporate the budgeted amounts for the period under review.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "The financial statements for the six months period ended 30 June, 2021 were submitted for audit on 20, May 2023, one year and seven months after the statutory deadline.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "the Audit Committee only met once during the period under review. Further, the appointment letters and curriculum vitaes (CV) of the members of the Board were not provided for audit.",
+      "page": 17,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "KCB",
+      "account_raw": "1270862510",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862618",
+      "page": 8
+    },
+    {
+      "bank": "KCB",
+      "account_raw": "1270862790",
+      "page": 8
+    }
+  ]
+}

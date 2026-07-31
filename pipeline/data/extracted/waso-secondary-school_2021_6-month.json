@@ -1,0 +1,196 @@
+{
+  "findings": [
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4448074",
+        "4633456",
+        "185382"
+      ],
+      "quote": "Review of financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Capitation Grants for Operation 4,448,074 4,633,456 185,382",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4801032",
+        "2478500",
+        "2322532"
+      ],
+      "quote": "Review of financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... School Fund Income - Parents Contribution 4,801,032 2,478,500 2,322,532",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "742154",
+        "555774",
+        "186380"
+      ],
+      "quote": "Review of financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Payment for Tuition 742,154 555,774 186,380",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "3514334",
+        "2666448",
+        "847886"
+      ],
+      "quote": "Review of financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Payment for Operations 3,514,334 2,666,448 847,886",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "2594885",
+        "2737955",
+        "143070"
+      ],
+      "quote": "Review of financial statements revealed variances between amounts reflected in the statement of receipts and payments and amounts in the cashflow statement as detailed below; ... Boarding and School Fund Payments 2,594,885 2,737,955 143,070",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1688246"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects cash and cash equivalents balance of Kshs.1,688,246 as disclosed in Notes 8 and 9 to the financial statements. Review of cash and bank records revealed that the balance was not supported by ledger, cashbooks and cash survey reports. Further, bank reconciliation statements presented for audit had alterations which were not acknowledged and approved.",
+      "page": 14,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "1194570",
+        "145260"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts payable balance of Kshs.1,194,570 as disclosed in Note 12 to the financial statements. Included in the payables is prepaid fees amounting to Kshs.145,260 for which no supporting schedule was provided for audit review.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "11060545",
+        "7744422"
+      ],
+      "quote": "The statement of financial assets and financial liabilities reflects accounts receivable balance of Kshs.11,060,545 in respect of fees arrears as disclosed in Note 11 to the financial statements. However, included in the balance are receivables amounting to Kshs.7,744,422 which had been outstanding for more than (2) years.",
+      "page": 15,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "109000"
+      ],
+      "quote": "Included in the expenditure is an amount of Kshs.109,000 transferred to Kenya Secondary Schools Heads Association (KESSHA). However, KESSHA is a welfare organization that draws its membership from School Principals only. The organization is not defined in Government Funding system and there is no assurance that it has implemented effective, efficient, and transparent financial management and internal control systems to manage the funds transferred by schools.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unexplained_variance",
+      "amounts_kes": [
+        "4448074",
+        "1909750",
+        "1600000",
+        "309750"
+      ],
+      "quote": "The statement of receipts and payments reflects operations grants amount of Kshs.4,448,074 as disclosed in Note 2 to the financial statements from the Ministry of Education credited in the operations bank account. Included in the amount is Kshs.1,909,750 in respect of infrastructure grant which was to be transferred to infrastructure bank account for maintenance and improvement of the School's facilities. However, only Kshs.1,600,000 was transferred to infrastructure account, leaving a balance of Kshs.309,750 as at 30 June,2021.",
+      "page": 16,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "Examination of records revealed that the Institute distributed two thousand, two hundred and eight (2,208) books to the School while only one thousand seven hundred and thirty-six (1,736) books were issued to the students, resulting to an unexplained excess text books of four hundred and seventy-two (472) books in the School store.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School did not have an approved School Improvement plan, contrary to Section 2.2 of the Ministry of Education Operation Manual for Utilization of Learner Capitation Grant and Other School Funds",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "nemis_enrolment_mismatch",
+      "amounts_kes": [
+        "311416"
+      ],
+      "quote": "Comparison of data from National Education Management and Information System (NEMIS) with records from the County Director of Education revealed that during the period, NEMIS reflected four hundred and ninetythree (493) students while records from the County Director of Education had five hundred and seven (507) students, resulting to unregistered fourteen (14) students. Management indicated that the students were not registered as a result of lack of birth certificates and cases of over aged students. The under-registration in NEMIS may have resulted to an underfunding of the School by an amount of Kshs.311,416.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the year under review, Management submitted the financial statements to the Auditor-General on 9 January, 2023 instead of the statutory deadline of 30 September, 2021.",
+      "page": 17,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Review of the fixed assets register revealed that the school owns assets valued at Kshs.32,408,429. However, the register was incomplete as it lacked important details such as date of acquisition. In addition, the assets were not tagged for ease of identification.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [
+        "32408429"
+      ],
+      "quote": "Annex 2 to the financial statements reflects summary of fixed assets register balance of Kshs.32,408,429 in respect of fixed assets which includes land whose ownership documents were not provided for audit.",
+      "page": 18,
+      "confidence": 0.9
+    },
+    {
+      "type": "unconfirmed_balance",
+      "amounts_kes": [],
+      "quote": "During the period under review, the School had constituted an audit committee and an internal audit unit as required by Regulation 166 (1) and (2) of the Public Finance Management (National Government), 2015 ... However, no meeting was held during the year to deliberate on the audit reports by the internal audit unit.",
+      "page": 18,
+      "confidence": 0.9
+    }
+  ],
+  "accounts": [
+    {
+      "bank": "Equity",
+      "account_raw": "0410295286724-Main Account",
+      "page": 7
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410278975015-CDF",
+      "page": 7
+    },
+    {
+      "bank": "Equity",
+      "account_raw": "0410263297991-Development Account",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000045-Tuition",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000046-Operation",
+      "page": 7
+    },
+    {
+      "bank": "Consolidated",
+      "account_raw": "10111203000189-Infrastructure",
+      "page": 7
+    }
+  ]
+}
